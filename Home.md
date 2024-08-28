@@ -115,6 +115,20 @@ A continuación, se detallan en un diagrama los procesos de interacción.
 
 ### 2.2 Exploración de Antecedentes y Aplicaciones Similares
 
+**Exploramos tres casos similares**: 
+
+- SensorMatic-ShopperTrak: https://www.sensormatic.com/es_es/traffic-insights, ofrecen modelos para rastrear el trafico de clientes y el tiempo de permanencia en la tienda, pero no detallan el proceso que hacen con esos datos para estudios posteriores.
+
+![image](https://github.com/user-attachments/assets/d257da5b-0781-4cfc-b9c1-ff31850f7c55)
+
+- SalesLayer: https://www.saleslayer.com/es, ofrecen modelos de eye-tracking para tiendas virtuales, pero no para tiendas físicas o que no funcionen como eccomerse.\
+
+![image](https://github.com/user-attachments/assets/5bb37e09-262f-42d5-ab6d-ac8528f42608)
+
+- LeewayHertz-Hotspot Zone: https://www.leewayhertz.com/hotspot-zone-detection/, ofrecen modelos de detección con computer vision para identificar zonas de calor donde las personas se hallan apoyado de alguna forma y evitar el contacto de ellas (enfocado en la prevención del contagio de covid), pero no tienen su enfoque en retail y comportamiento de clientes en las tiendas.
+
+![image](https://github.com/user-attachments/assets/00581ca1-5eae-4c86-ac48-c45c9e812272)
+
 ## Sección 3. User Story Mapping y Backlog del Producto
 
 ## Sección 4. Sprint Backlog 
