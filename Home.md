@@ -151,12 +151,12 @@ Link al backlog: https://github.com/LuisFelipeU38/StoreSight/issues
 
 - Para el sprint 1 hemos seleccionado las siguientes historias de usuario y especificado sus criterios de aceptación, las historias de usuario estarán especificadas en el backlog y están divididas en releases en el story map. (SE ADJUNTA LINK PARA VER EN DETALLE CADA HISTORIA DE USUARIO ELEGIDA PARA EL SPINT 1!)
 
-HU NUMERO 1: Subir video: https://github.com/LuisFelipeU38/StoreSight/issues/1
-HU NUMERO 2: Validación de video: https://github.com/LuisFelipeU38/StoreSight/issues/2
-HU NUMERO 3: Visualización de Zonas de Calor: https://github.com/LuisFelipeU38/StoreSight/issues/3
-HU NUMERO 13: Notificaciones de procesamiento: https://github.com/LuisFelipeU38/StoreSight/issues/13
-HU NUMERO 20: Implementación Login/Logout: https://github.com/LuisFelipeU38/StoreSight/issues/20
-HU NUMERO 19: Interfaz de Usuario Funcional: https://github.com/LuisFelipeU38/StoreSight/issues/19
+- HU NUMERO 1: Subir video: https://github.com/LuisFelipeU38/StoreSight/issues/1
+- HU NUMERO 2: Validación de video: https://github.com/LuisFelipeU38/StoreSight/issues/2
+- HU NUMERO 3: Visualización de Zonas de Calor: https://github.com/LuisFelipeU38/StoreSight/issues/3
+- HU NUMERO 13: Notificaciones de procesamiento: https://github.com/LuisFelipeU38/StoreSight/issues/13
+- HU NUMERO 20: Implementación Login/Logout: https://github.com/LuisFelipeU38/StoreSight/issues/20
+- HU NUMERO 19: Interfaz de Usuario Funcional: https://github.com/LuisFelipeU38/StoreSight/issues/19
 
 ## Sección 5. Prototipos Iniciales
 
