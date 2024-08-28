@@ -131,6 +131,20 @@ A continuación, se detallan en un diagrama los procesos de interacción.
 
 ## Sección 3. User Story Mapping y Backlog del Producto
 
+### 3.1 Story mapping
+
+- A continuación, se presenta un link directo al Story Mapping utilizando miro y se adjunta una imagen previa:
+
+![image](https://github.com/user-attachments/assets/9ecd7b17-400f-4922-877c-0a061edf7681)
+
+Link directo al story map: https://miro.com/app/board/uXjVKp5CZpM=/?share_link_id=644975697733
+
+### 3.2 Backlog del producto
+
+- A continuación, se adjunta un pantallazo para observar el backlog con las historias de usuario definidas y diferenciadas.
+
+
+
 ## Sección 4. Sprint Backlog 
 
 ## Sección 5. Prototipos Iniciales
