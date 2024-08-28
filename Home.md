@@ -166,7 +166,6 @@ Link al backlog: https://github.com/LuisFelipeU38/StoreSight/issues
 ![image](https://github.com/user-attachments/assets/86a62f72-8c22-4db0-a76f-8adbb923ce82)
 ![image](https://github.com/user-attachments/assets/ce565245-5665-4527-a644-15ae61ce97f1)
 
-
 ## Base de Arquitectura
 
 ### 1. Alcance
@@ -225,6 +224,24 @@ El sistema de análisis de tráfico de clientes se encargará de procesar videos
 
 ### 6. Diagrama de Componentes del Sistema
 
+Identificación de Componentes Principales:
+
+- Frontend (Django): Interfaz de usuario donde los gerentes de tienda u otros usuarios pueden subir videos, revisar los resultados, y gestionar sus cuentas.
+
+- Backend (Django): Servidor que maneja las solicitudes desde el frontend, gestiona la lógica de negocio, y coordina la interacción con los módulos de análisis y la base de datos.
+
+- Módulo de Procesamiento (Google Colab + YOLO-Ultralytics): El componente que realiza el análisis de los videos subidos para generar los heatmaps.
+
+- Base de Datos (Django ORM + Posiblemente SQLite o PostgreSQL): Donde se almacenan los usuarios, videos subidos, y resultados de los análisis.
+
+- Sistema de Almacenamiento (Google Drive/Cloud Storage): Para almacenar los videos subidos y procesados por cada usuario.
+
+**Relaciones entre los Componentes:**
+
+- Frontend <-> Backend (Django): El frontend envía los videos al backend para ser procesados y recibe los resultados de los análisis. Backend (Django) <-> Módulo de Procesamiento (Google Colab): El backend envía los videos al módulo de procesamiento en Colab, y recibe los heatmaps generados. Backend <-> Base de Datos: El backend almacena los detalles de los usuarios, videos subidos, y resultados de los análisis en la base de datos. Módulo de Procesamiento <-> Sistema de Almacenamiento: Los videos y resultados procesados pueden ser guardados en un sistema de almacenamiento en la nube, accesible a través del backend.
+
+![image](https://github.com/user-attachments/assets/0d192882-356c-40f1-aa7d-85f2d810e8ed)
+
 ### 7. Equipo de Trabajo
 1. **David Londono Sánchez (Desarrollador):** Encargado de desarrollar las funcionalidades a nivel de software, y asegurarse de que todo funcione correctamente según los requisitos del proyecto.
 2. **David Álvarez Grisales (Analista, Desarrollador):** Encargado de presentar los requisitos del producto, el cómo se definieron las historias de usuario y los criterios de aceptación.
@@ -258,8 +275,26 @@ El sistema de análisis de tráfico de clientes se encargará de procesar videos
 
 ### 10. Recursos y Costos
 
+- Calculamos y simulamos los costos del proyecto dependiendo de varios factores, incluyendo salarios y costos de software. A continuación, presentamos una estimación aproximada para un proyecto de este tipo, considerando un escenario académico o simulado:
+Costos de Personal Desarrolladores (2 personas): Suponiendo un costo mensual de $1,500 por desarrollador, y una duración del proyecto de 3 meses. $1,500 * 2 * 3 = $9,000 Arquitecto (1 persona): Suponiendo un costo mensual de $2,000 y 3 meses de proyecto. $2,000 * 3 = $6,000 Scrum Master (1 persona): Suponiendo un costo mensual de $1,700 y 3 meses de proyecto. $1,700 * 3 = $5,100 Analista (1 persona): Suponiendo un costo mensual de $1,500 y 3 meses de proyecto. $1,500 * 3 = $4,500 Total de Costos de Personal: $24,600
+
+- Costos de Software Google Colab Pro+: Para procesamiento intensivo con modelos como YOLO-Ultralytics. $49.99/mes * 3 meses = $150 Almacenamiento en la Nube (Google Drive/Cloud Storage): Dependiendo del uso de espacio. Estimación: $100 por el tiempo del proyecto. Total de Costos de Software: $250
+
 ### 11. Tipos de Pruebas y Técnicas
 **Tipos de Pruebas:**
 - **Caja Negra:** Pruebas funcionales para asegurar que las funcionalidades operan como se espera.
 - **Caja Blanca:** Pruebas de integración para asegurar que los componentes del sistema interactúan correctamente.
 - **Caja Gris:** Pruebas de rendimiento y seguridad para asegurar que el sistema maneja las cargas y protege los datos adecuadamente.
+
+### 12. Reglas y estilo de Programación
+
+- Nombramiento variables y funciones: usar nombres descriptivos para variables y funciones; nombrar variables en "camelCase" y funciones en "PascalCase".
+
+- Identacion: usar siempre tab como Identacion.
+
+- Longitud de líneas: limitar las líneas de código a 80-100 caracteres para mejorar la legibilidad.
+
+- Comentarios: comentarios claros y concisos para explicar el propósito y las variables implicadas de cada función.
+
+- Espaciado: dejar 2 líneas en blanco para separar funciones, y 3 líneas en blanco para separar clases.
+
