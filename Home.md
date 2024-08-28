@@ -34,7 +34,11 @@ Para garantizar que todos los aspectos del proyecto sean cubiertos de manera efe
 **Contexto:**
 - **Sistemas de Hardware:** Cámaras de seguridad instaladas en la tienda que graban videos de los movimientos de los clientes.
 - **Sistemas de Software:** Plataforma de análisis de videos, interfaz web para visualización de datos, y sistemas de almacenamiento de videos.
-- **Diagrama de Contexto:** hacer diagrama 
+- **Diagrama de Contexto:** 
+
+A continuación, se detalla en un diagrama de contexto la interacción del tipo de personas con el sistema:
+
+![image](https://github.com/user-attachments/assets/9a5f951a-6f9a-43b8-8eaa-be2aa05396db)
 
 ### 1.4 Descripción del Proceso de Interacción
 
@@ -44,15 +48,7 @@ Para garantizar que todos los aspectos del proyecto sean cubiertos de manera efe
 3. Recibe y revisa los reportes generados (mapas de calor, gráficos de productos populares).
 4. Toma decisiones sobre la redistribución de productos basándose en los insights obtenidos.
 
-**Equipo de Marketing:**
-1. Accede a los reportes de análisis de clientes.
-2. Identifica productos y áreas de alta demanda.
-3. Planifica y ejecuta campañas promocionales basadas en los datos.
-
-**Analista de Datos:**
-1. Revisa los reportes detallados generados por el sistema.
-2. Proporciona recomendaciones estratégicas a la dirección basadas en el análisis de datos históricos.
-3. Monitorea cambios en patrones de comportamiento tras la implementación de nuevas estrategias.
+A continuación, se detallan en un diagrama los procesos de interacción.
 
 ![image](https://github.com/user-attachments/assets/c54ffc4a-95a4-4220-a4f9-28c7fc6091c0)
 
