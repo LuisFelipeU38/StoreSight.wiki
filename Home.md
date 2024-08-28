@@ -54,6 +54,8 @@ Para garantizar que todos los aspectos del proyecto sean cubiertos de manera efe
 2. Proporciona recomendaciones estratégicas a la dirección basadas en el análisis de datos históricos.
 3. Monitorea cambios en patrones de comportamiento tras la implementación de nuevas estrategias.
 
+![image](https://github.com/user-attachments/assets/c54ffc4a-95a4-4220-a4f9-28c7fc6091c0)
+
 ### 1.5 Glosario de Términos
 
 - **Mapa de Calor:** Visualización gráfica que muestra las áreas con mayor y menor frecuencia de movimiento de clientes dentro de la tienda.
@@ -72,9 +74,16 @@ Para garantizar que todos los aspectos del proyecto sean cubiertos de manera efe
 - **Técnica seleccionada:** Encuestas
   - **Descripción:** En esta sesión, diseñaremos y enviaremos encuestas a un grupo seleccionado de usuarios finales, como gerentes de tiendas, empleados de supermercados y clientes frecuentes. Las encuestas incluirán preguntas específicas para entender mejor sus necesidades y expectativas respecto al sistema de análisis de tráfico de clientes. Recopilaremos las respuestas y analizaremos los resultados para identificar patrones y prioridades en los requisitos del sistema.
   - **Evidencias de la reunión:**
-    - Capturas de pantalla del diseño de la encuesta.
-    - Ejemplares de las respuestas recibidas.
-    - Gráficos y tablas que muestren el análisis de las respuestas.
+![image](https://github.com/user-attachments/assets/5763a25c-65c4-4a31-aadd-c915b87c44e5)
+![image](https://github.com/user-attachments/assets/5adf7fda-683c-4e99-b8e3-6c1844d18ff8)
+![image](https://github.com/user-attachments/assets/43e5958e-685a-4d46-95de-a38e26de3c6d)
+![image](https://github.com/user-attachments/assets/46b8e8a2-e643-4c54-9cd2-e79232c98548)
+![image](https://github.com/user-attachments/assets/3ee33270-0a8b-4c2e-9b31-69349515e3cd)
+![image](https://github.com/user-attachments/assets/eee782c3-9caf-4f02-891b-f8be208a9078)
+![image](https://github.com/user-attachments/assets/3ce6dd3e-75b3-4c7f-8b59-903ba0652e2a)
+![image](https://github.com/user-attachments/assets/ef09cdd3-e17c-42b1-8067-4acacac1c8d4)
+![image](https://github.com/user-attachments/assets/1593e56e-85ec-4d13-85fe-fb88dac87ea8)
+
   - **Conflictos presentados en la reunión:**
     - Podrían surgir dificultades en la interpretación de algunas respuestas ambiguas.
     - Es posible que algunas preguntas no sean completamente comprendidas por los encuestados, lo que podría requerir aclaraciones adicionales.
@@ -89,13 +98,13 @@ Para garantizar que todos los aspectos del proyecto sean cubiertos de manera efe
     - Vape 247 - Tienda
 
 **Sesión 2: Lluvia de Ideas**
-- **Número de la sesión y fecha:** Sesión 2 - 10/08/2024
+- **Número de la sesión y fecha:** Sesión 2 - 12/08/2024
 - **Técnica seleccionada:** Lluvia de Ideas
   - **Descripción:** Durante esta sesión, organizaremos una lluvia de ideas con el equipo de desarrollo y los principales stakeholders para generar ideas sobre las funcionalidades que debería incluir el sistema y cómo estas podrían satisfacer mejor las necesidades identificadas en la sesión anterior. Nos enfocaremos en explorar soluciones creativas y evaluar la viabilidad técnica de cada propuesta.
   - **Evidencias de la reunión:**
-    - Capturas de pantalla de la sesión (si es virtual) o fotos de las notas en pizarra (si es presencial).
-    - Listado de ideas generadas durante la sesión.
-    - Documentación de las discusiones sobre las propuestas más viables.
+![image](https://github.com/user-attachments/assets/0b0fc906-965a-4cea-97f3-ad00e145d7a1)
+![image](https://github.com/user-attachments/assets/326031b2-d32b-45be-b72d-272a0f38b3da)
+
   - **Conflictos presentados en la reunión:**
     - Pueden surgir desacuerdos sobre la priorización de las ideas propuestas.
     - Discusiones sobre la viabilidad técnica y el alcance de algunas ideas innovadoras.
@@ -116,7 +125,12 @@ Para garantizar que todos los aspectos del proyecto sean cubiertos de manera efe
 
 ## Sección 5. Prototipos Iniciales
 
----
+![image](https://github.com/user-attachments/assets/888d5886-f368-442b-80a2-e00fbaf47474)
+![image](https://github.com/user-attachments/assets/621f4ca2-9b14-4128-933c-3ea35b161746)
+![image](https://github.com/user-attachments/assets/fabe60fa-6100-4f36-b683-c9f50b57299a)
+![image](https://github.com/user-attachments/assets/86a62f72-8c22-4db0-a76f-8adbb923ce82)
+![image](https://github.com/user-attachments/assets/ce565245-5665-4527-a644-15ae61ce97f1)
+
 
 ## Base de Arquitectura
 
@@ -157,27 +171,60 @@ El sistema de análisis de tráfico de clientes se encargará de procesar videos
    - **Descripción:** Permite a los usuarios interactuar con el sistema, cargar videos y visualizar reportes.
    - **Funcionalidad:** Diseñada para ser intuitiva y fácil de usar.
 
-### 3. Diagrama de Componentes
+### 3. Dimensión del Sistema
+**Descripción:**
+- **Tiempo Esperado en el Sistema:** El tiempo de procesamiento para cada video dependerá de la longitud y resolución del video, así como de la capacidad del hardware del servidor. Se estima un tiempo promedio de procesamiento de 30 minutos a 1 hora por video de 1 hora de duración.
+- **Cantidad de Usuarios:** Se espera que el sistema sea utilizado por 5-10 gerentes de tienda en cada implementación.
+- **Peticiones a Recibir:** El sistema deberá manejar múltiples solicitudes simultáneas de carga de videos y generación de reportes. Se espera un volumen de hasta 50 videos por semana en una tienda.
+- **Otras Dimensiones:**
+  - **Almacenamiento de Datos:** Se necesitará suficiente capacidad para almacenar videos y datos analizados, estimado en varios terabytes.
+  - **Escalabilidad:** El sistema debe ser capaz de escalar para soportar el análisis de videos adicionales a medida que se agregan más tiendas.
 
-(Adjuntar diagrama aquí)
+### 4. Requisitos No Funcionales (Opcional)
+- **Seguridad:** El sistema debe asegurar que los videos y los datos analizados estén protegidos contra accesos no autorizados.
+- **Rendimiento:** El tiempo de respuesta para la generación de reportes no debe exceder de 5 minutos por video.
+- **Usabilidad:** La interfaz debe ser intuitiva y fácil de usar para usuarios sin experiencia técnica.
 
-### 4. Diseño de la Base de Datos
+### 5. Diagrama de Clases
+![image](https://github.com/user-attachments/assets/6e8b93c3-13ac-4563-b239-0f2b46f24911)
 
-**Tablas y Campos:**
-- **Videos:**
-  - `id` (INT, PK)
-  - `file_path` (VARCHAR)
-  - `upload_date` (DATETIME)
-- **Análisis:**
-  - `id` (INT, PK)
-  - `video_id` (INT, FK)
-  - `heatmap_data` (BLOB)
-  - `product_interaction_data` (BLOB)
-- **Usuarios:**
-  - `id` (INT, PK)
-  - `name` (VARCHAR)
-  - `email` (VARCHAR)
-  - `role` (VARCHAR)
+### 6. Diagrama de Componentes del Sistema
 
+### 7. Equipo de Trabajo
+1. **David Londono Sánchez (Desarrollador):** Encargado de desarrollar las funcionalidades a nivel de software, y asegurarse de que todo funcione correctamente según los requisitos del proyecto.
+2. **David Álvarez Grisales (Analista, Desarrollador):** Encargado de presentar los requisitos del producto, el cómo se definieron las historias de usuario y los criterios de aceptación.
+3. **Sara Domínguez Robledo (Arquitecto):** Encargada de diseñar la estructura del sistema, elige las tecnologías a utilizar y define cómo los diferentes componentes del software interactuarán entre sí.
+4. **Daniela Arango Gutiérrez (Tester):** Encargada de hacer las pruebas correspondientes y asegurar que todas las funcionalidades trabajen correctamente.
+5. **Luis Felipe Urquijo Vargas (Scrum Master):** Encargado de facilitar el proceso de desarrollo del equipo, asegura que se sigan las prácticas ágiles y elimina obstáculos. Coordina las reuniones, y se asegura de que el proyecto avance según lo planeado.
 
+### 8. Alcance de Pruebas
+**Historias de Usuario (Backlog):**
+- **Probadas:**
+  - Carga y procesamiento de videos.
+  - Generación de mapas de calor y reportes de productos populares.
+- **No Probadas:**
+  - Análisis en tiempo real (por no estar incluido en el PMV).
+- **Entornos de Prueba:**
+  - Entorno de desarrollo y pruebas.
+- **Tipo de Pruebas:**
+  - Pruebas de funcionalidad.
+  - Pruebas de integración.
 
+### 9. Estrategia
+**Actividades de Pruebas:**
+- **Planeación:**
+  - Definición de casos de prueba y criterios de aceptación.
+- **Diseño:**
+  - Creación de scripts de prueba y configuración del entorno de pruebas.
+- **Ejecución:**
+  - Realización de pruebas de funcionalidad, integración y rendimiento.
+- **Reporte de Resultados:**
+  - Documentación de defectos y generación de informes de resultados.
+
+### 10. Recursos y Costos
+
+### 11. Tipos de Pruebas y Técnicas
+**Tipos de Pruebas:**
+- **Caja Negra:** Pruebas funcionales para asegurar que las funcionalidades operan como se espera.
+- **Caja Blanca:** Pruebas de integración para asegurar que los componentes del sistema interactúan correctamente.
+- **Caja Gris:** Pruebas de rendimiento y seguridad para asegurar que el sistema maneja las cargas y protege los datos adecuadamente.
