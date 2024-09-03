@@ -1,6 +1,6 @@
 # **Esquema Plan De Negocios**
 
-## **Resumen Ejecutivo**
+## 1. **Resumen Ejecutivo**
 
 ### **Descripción del Negocio:**
 El negocio se enfoca en ofrecer un sistema de análisis de tráfico de clientes mediante el uso de visión por computadora. Este sistema permite a las tiendas y supermercados obtener datos detallados sobre los patrones de movimiento de los clientes dentro de sus instalaciones, identificando áreas más frecuentadas, productos populares, y optimizando la distribución de productos.
@@ -21,7 +21,7 @@ Existen soluciones similares en el mercado, como sistemas de análisis en tiempo
 - **Corto Plazo:** Implementar el sistema en al menos 10 tiendas en el primer año.
 - **Largo Plazo:** Expandir el servicio a nivel nacional y desarrollar nuevas funcionalidades basadas en la retroalimentación de los usuarios.
 
-## **Descripción del Negocio**
+## 2. **Descripción del Negocio**
 
 ### **Historia y Antecedentes:**
 El negocio fue fundado en [Año] con la misión de mejorar la eficiencia en la distribución de productos dentro de tiendas y supermercados mediante el uso de tecnología avanzada de visión por computadora.
@@ -33,7 +33,7 @@ El negocio fue fundado en [Año] con la misión de mejorar la eficiencia en la d
 ### **Valores:**
 Innovación, Precisión, Compromiso con la calidad, y Orientación al cliente.
 
-## **Análisis del Mercado**
+## 3. **Análisis del Mercado**
 
 ### **Investigación de Mercado:**
 El mercado de análisis de tráfico de clientes está en crecimiento debido a la necesidad de las tiendas de optimizar sus operaciones y mejorar la experiencia del cliente.
@@ -47,7 +47,7 @@ Gerentes de tiendas y supermercados interesados en mejorar la distribución de p
 ### **Análisis de Competencia:**
 Existen competidores en el área de análisis de tráfico en tiempo real, pero nuestro enfoque único en el análisis de videos preexistentes y la personalización nos otorgan una ventaja competitiva.
 
-## **Producto o Servicio**
+## 4. **Producto o Servicio**
 
 ### **Descripción del Producto/Servicio:**
 El software analiza videos preexistentes de las cámaras de seguridad para generar reportes detallados sobre los patrones de movimiento de los clientes dentro de la tienda.
@@ -58,7 +58,7 @@ Ofrecemos un análisis detallado y personalizado que ayuda a los gerentes de tie
 ### **Ciclo de Vida del Producto:**
 El producto se actualizará periódicamente con nuevas funcionalidades basadas en la retroalimentación de los usuarios y las tendencias del mercado.
 
-## **Estrategia de Marketing y Ventas**
+## 5. **Estrategia de Marketing y Ventas**
 
 ### **Plan de Marketing:**
 Utilizaremos marketing digital, demostraciones personalizadas y recomendaciones para promocionar el software.
@@ -69,7 +69,7 @@ El software se ofrecerá como un servicio (SaaS) con una suscripción mensual. L
 ### **Estrategia de Precios:**
 Los precios se establecerán en función del tamaño de la tienda y el volumen de videos a analizar.
 
-## **Finanzas**
+## 6. **Finanzas**
 
 ### **Proyecciones Financieras:**
 Esperamos alcanzar un punto de equilibrio en el segundo año de operaciones, con un crecimiento continuo en la base de clientes.
