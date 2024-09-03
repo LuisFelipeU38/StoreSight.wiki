@@ -42,7 +42,7 @@ image
 ## 2. **Descripción del Negocio**
 
 ### **Historia y Antecedentes:**
-El negocio fue fundado en [Año] con la misión de mejorar la eficiencia en la distribución de productos dentro de tiendas y supermercados mediante el uso de tecnología avanzada de visión por computadora.
+El negocio fue fundado en 2024 con la misión de mejorar la eficiencia en la distribución de productos dentro de tiendas y supermercados mediante el uso de tecnología avanzada de visión por computadora.
 
 ### **Misión y Visión:**
 - **Misión:** Ayudar a las tiendas a optimizar sus operaciones y mejorar la experiencia del cliente a través del análisis de tráfico de clientes.
@@ -64,6 +64,20 @@ Gerentes de tiendas y supermercados interesados en mejorar la distribución de p
 
 ### **Análisis de Competencia:**
 Existen competidores en el área de análisis de tráfico en tiempo real, pero nuestro enfoque único en el análisis de videos preexistentes y la personalización nos otorgan una ventaja competitiva.
+
+## Análisis de Competencia
+
+En el mercado actual, existen varias soluciones que intentan abordar problemas similares al nuestro, aunque con enfoques y alcances diferentes. A continuación, se detallan algunas de las principales competencias:
+
+1. **SensorMatic-ShopperTrak**
+   - **Limitación:** No detallan el proceso que hacen con esos datos para estudios posteriores, lo que limita su aplicabilidad para un análisis profundo del comportamiento del cliente.
+
+2. **SalesLayer**
+   - **Limitación:** Su enfoque está en el comercio electrónico, no en tiendas físicas, lo que los hace menos relevantes para el análisis en entornos físicos.
+
+3. **LeewayHertz-Hotspot Zone**
+   - **Limitación:** Su enfoque no está en retail ni en el análisis de comportamiento de clientes en tiendas físicas.
+
 
 ## 4. **Producto o Servicio**
 
