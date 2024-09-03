@@ -6,7 +6,14 @@
 El negocio se enfoca en ofrecer un sistema de análisis de tráfico de clientes mediante el uso de visión por computadora. Este sistema permite a las tiendas y supermercados obtener datos detallados sobre los patrones de movimiento de los clientes dentro de sus instalaciones, identificando áreas más frecuentadas, productos populares, y optimizando la distribución de productos.
 
 ### **Fundadores/Equipo de Gestión:**
-El equipo está compuesto por expertos en desarrollo de software, inteligencia artificial, y análisis de datos. Los fundadores son [Nombre del Fundador 1], [Nombre del Fundador 2], y [Nombre del Fundador 3].
+
+| Integrante                | Rol            | Contacto                      |
+|---------------------------|-----------------|-------------------------------|
+| David Londono Sánchez     | Desarrollador    | Email: dlondonos2@eafit.edu.co|
+| David Álvarez Grisales    | Analista         | Email: dalvarezg@eafit.edu.co |
+| Sara Domínguez Robledo    | Arquitecto       | Email: sdominguer@eafit.edu.co|
+| Daniela Arango Gutiérrez  | Tester           | Email: darangog2@eafit.edu.co |
+| Luis Felipe Urquijo Vargas| Scrum Master     | Email: lfurquijov@eafit.edu.co|
 
 ### **Productos/Servicios:**
 El producto principal es un software de análisis de tráfico de clientes que utiliza videos preexistentes de cámaras de seguridad para generar reportes detallados sobre las áreas y productos más frecuentados en la tienda.
