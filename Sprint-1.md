@@ -24,7 +24,7 @@ Tiendas y supermercados que buscan optimizar la distribución de productos y mej
 ### **Competencia:**
 Existen soluciones similares en el mercado, como sistemas de análisis en tiempo real y herramientas de análisis de datos retail, pero nuestro enfoque en el análisis post-procesado y la personalización según las necesidades de cada tienda nos diferencia.
 
-Exploramos tres casos similares, los cuales pueden ser posibles competencias:
+**Exploramos tres casos similares, los cuales pueden ser posibles competencias:**
 
 SensorMatic-ShopperTrak: https://www.sensormatic.com/es_es/traffic-insights, ofrecen modelos para rastrear el trafico de clientes y el tiempo de permanencia en la tienda, pero no detallan el proceso que hacen con esos datos para estudios posteriores.
 image
