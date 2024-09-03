@@ -1,4 +1,3 @@
-# Plan de negocios
 # **Esquema Plan De Negocios**
 
 ## **Resumen Ejecutivo**
