@@ -108,3 +108,5 @@ Esperamos alcanzar un punto de equilibrio en el segundo año de operaciones, con
 
 ### **Necesidades de Financiamiento:**
 Se necesitará una inversión inicial para el desarrollo del software y la infraestructura, estimada en [monto].
+
+# **Diseño de casos de pruebas funcionales**
