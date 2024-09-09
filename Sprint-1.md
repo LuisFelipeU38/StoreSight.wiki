@@ -114,10 +114,22 @@ Se necesitará una inversión inicial para el desarrollo del software y la infra
 ## a) **HU No.3 Visualización de Zonas de Calor**
 
 ### **Ítem 1: Casos de Prueba Funcional Asociados:**
-Se han definido y asociado 2 casos de prueba funcionales para esta historia de usuario.
+Se han definido y asociado 3 casos de prueba funcionales para esta historia de usuario.
 
-- Caso de Prueba 1: Verificación de la correcta generación del mapa de calor con datos de entrada válidos.
+- Caso de Prueba 1: Verificación de la correcta generación interna del mapa de calor con datos de entrada válidos.
 - Caso de Prueba 2: Validación de mensajes de error cuando el archivo subido no es compatible.
 - Caso de Prueba 3: Visualización de video de forma correcta desde la interfaz.
 
 ### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
+Se hicieron las respectivas pruebas para cada caso.
+
+**Evidencia de Ejecución:**
+- Caso de Prueba 1: Ejecutado el 07/09/2024, resultado exitoso. El mapa de calor se generó correctamente mostrando diferentes frecuencias detectadas.
+- Caso de Prueba 2: Ejecutado el 07/09/2024, resultado fallido. El sistema no muestra el mensaje de error adecuado para archivos no compatibles.
+- Caso de Prueba 3: Ejecutado el 07/09/2024, resultado fallido. La interfaz no permite al usuario reproducir el video procesado.
+
+**Reporte de errores:**
+- Error Caso 2: En el Caso de Prueba 2, no se muestra el mensaje de error adecuado para archivos con distintos formato del permitido.
+- Error Caso 3: En el Caso de Prueba 3, no se permite la visualización del video en la interfaz luego de ser procesado.
+
+
