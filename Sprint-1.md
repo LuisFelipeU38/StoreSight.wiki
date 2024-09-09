@@ -114,3 +114,10 @@ Se necesitará una inversión inicial para el desarrollo del software y la infra
 ## a) **HU No.3 Visualización de Zonas de Calor**
 
 ### **Ítem 1: Casos de Prueba Funcional Asociados:**
+Se han definido y asociado 2 casos de prueba funcionales para esta historia de usuario.
+
+- Caso de Prueba 1: Verificación de la correcta generación del mapa de calor con datos de entrada válidos.
+- Caso de Prueba 2: Validación de mensajes de error cuando el archivo subido no es compatible.
+- Caso de Prueba 3: Visualización de video de forma correcta desde la interfaz.
+
+### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
