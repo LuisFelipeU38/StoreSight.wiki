@@ -132,4 +132,23 @@ Se hicieron las respectivas pruebas para cada caso.
 - Error Caso 2: En el Caso de Prueba 2, no se muestra el mensaje de error adecuado para archivos con distintos formato del permitido.
 - Error Caso 3: En el Caso de Prueba 3, no se permite la visualización del video en la interfaz luego de ser procesado.
 
+### **Ítem 3: Escenarios Diferentes para Cada Caso de Prueba**
+Para cada caso de prueba se cuentan con distintos escenarios.
 
+**Caso de Prueba 1: Generación del Mapa de Calor.**
+- Escenario 1: Archivo cargado en formato MP4, mapa de calor se genera correctamente.
+- Escenario 2: Archivo cargado en formato AVI, mapa de calor se genera correctamente.
+- Escenario 3: Archivo cargado en formato JPG no compatible, No se muestra un mensaje de error adecuado.
+
+**Caso de Prueba 2: Manejo de errores.**
+- Escenario 1: Carga de video con formato adecuado, el proceso sigue sin problemas.
+- Escenario 2: Carga de un archivo no video, el sistema rechaza el archivo y muestra un error claro.
+
+**Caso de Prueba 3: Ver video desde interfaz.**
+- Escenario 1: Video procesado con éxito redirige a la interfaz de visualización, no permite reproducir el archivo en la interfaz.
+
+### **Ítem 4: Conexión Lógica entre Historia de Usuario, Caso de Prueba y Reporte de Error**
+
+- Historia de Usuario (HU-03): Necesidad del encargado de visualizar las áreas más y menos frecuentadas en la tienda.
+- Casos de Prueba: Diseñados para asegurar que el sistema genera, muestra y actualiza el mapa de calor adecuadamente y que maneja errores relacionados con formatos de video y dispositivos.
+- Reporte de Errores: La documentación de errores está directamente vinculada a los escenarios planteados en los casos de prueba, garantizando que se aborden y solucionen los problemas de visualización y generación del mapa de calor.
