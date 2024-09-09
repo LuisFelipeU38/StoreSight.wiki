@@ -111,4 +111,6 @@ Se necesitará una inversión inicial para el desarrollo del software y la infra
 
 # **Diseño de casos de pruebas funcionales**
 
-## a) ** HU No.3 Visualización de Zonas de Calor**
+## a) **HU No.3 Visualización de Zonas de Calor**
+
+### **Ítem 1: Casos de Prueba Funcional Asociados:**
