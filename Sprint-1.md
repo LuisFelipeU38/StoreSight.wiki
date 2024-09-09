@@ -110,3 +110,5 @@ Esperamos alcanzar un punto de equilibrio en el segundo año de operaciones, con
 Se necesitará una inversión inicial para el desarrollo del software y la infraestructura, estimada en [monto].
 
 # **Diseño de casos de pruebas funcionales**
+
+## a) ** HU No.3 Visualización de Zonas de Calor**
