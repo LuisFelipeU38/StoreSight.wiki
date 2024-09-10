@@ -132,12 +132,12 @@ Se hicieron las respectivas pruebas para cada caso.
 
 ![image](https://github.com/user-attachments/assets/78880c81-b179-4d57-b793-69fe084965cf)
 
-**- Caso de Prueba 3:** Ejecutado el 08/09/2024, resultado fallido. La interfaz no permite al usuario reproducir el video procesado.
+**- Caso de Prueba 3:** Ejecutado el 10/09/2024, resultado exitoso. La interfaz permite al usuario reproducir el video procesado.
 
-![image](https://github.com/user-attachments/assets/efd094da-fab7-4c55-96b5-8f63574ea375)
+![image](https://github.com/user-attachments/assets/54af55ad-81d6-4ace-ba07-76b2d3c6dc82)
 
 **Reporte de errores:**
-**- Error Caso 3:** En el Caso de Prueba 3, no se permite la visualización del video en la interfaz luego de ser procesado.
+**No se presentaron errores en los casos de prueba.**
 
 ### **Ítem 3: Escenarios Diferentes para Cada Caso de Prueba**
 Para cada caso de prueba se cuentan con distintos escenarios.
@@ -145,14 +145,14 @@ Para cada caso de prueba se cuentan con distintos escenarios.
 **Caso de Prueba 1: Generación del Mapa de Calor.**
 - Escenario 1: Archivo cargado en formato MP4, mapa de calor se genera correctamente.
 - Escenario 2: Archivo cargado en formato AVI, mapa de calor se genera correctamente.
-- Escenario 3: Archivo cargado en formato JPG no compatible, No se muestra un mensaje de error adecuado.
+- Escenario 3: Archivo cargado en formato JPG no compatible, se muestra un mensaje de error adecuado.
 
 **Caso de Prueba 2: Manejo de errores.**
 - Escenario 1: Carga de video con formato adecuado, el proceso sigue sin problemas.
 - Escenario 2: Carga de un archivo no video, el sistema rechaza el archivo y muestra un error claro.
 
 **Caso de Prueba 3: Ver video desde interfaz.**
-- Escenario 1: Video procesado con éxito redirige a la interfaz de visualización, no permite reproducir el archivo en la interfaz.
+- Escenario 1: Video procesado con éxito redirige a la interfaz de visualización, permite reproducir el archivo en la interfaz.
 
 ### **Ítem 4: Conexión Lógica entre Historia de Usuario, Caso de Prueba y Reporte de Error**
 
