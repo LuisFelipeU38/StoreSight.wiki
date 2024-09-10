@@ -126,7 +126,7 @@ Se hicieron las respectivas pruebas para cada caso.
 **Evidencia de Ejecución:**
 **- Caso de Prueba 1:** Ejecutado el 09/09/2024, resultado exitoso. El mapa de calor se generó correctamente mostrando diferentes frecuencias detectadas.
 
-![image](https://github.com/user-attachments/assets/bb7cc70f-8996-4b7a-a54f-b5ce54b866b7)
+![image](https://github.com/user-attachments/assets/d3e125d4-40a9-453f-ac93-41bf9a89a9b3)
 
 **- Caso de Prueba 2:** Ejecutado el 09/09/2024, resultado exitoso. El sistema muestra el mensaje de error adecuado para archivos no compatibles.
 
