@@ -124,9 +124,17 @@ Se han definido y asociado 3 casos de prueba funcionales para esta historia de u
 Se hicieron las respectivas pruebas para cada caso.
 
 **Evidencia de Ejecución:**
-- Caso de Prueba 1: Ejecutado el 07/09/2024, resultado exitoso. El mapa de calor se generó correctamente mostrando diferentes frecuencias detectadas.
-- Caso de Prueba 2: Ejecutado el 07/09/2024, resultado fallido. El sistema no muestra el mensaje de error adecuado para archivos no compatibles.
-- Caso de Prueba 3: Ejecutado el 07/09/2024, resultado fallido. La interfaz no permite al usuario reproducir el video procesado.
+**- Caso de Prueba 1:** Ejecutado el 09/09/2024, resultado exitoso. El mapa de calor se generó correctamente mostrando diferentes frecuencias detectadas.
+
+![image](https://github.com/user-attachments/assets/bb7cc70f-8996-4b7a-a54f-b5ce54b866b7)
+
+**- Caso de Prueba 2:** Ejecutado el 09/09/2024, resultado exitoso. El sistema muestra el mensaje de error adecuado para archivos no compatibles.
+
+![image](https://github.com/user-attachments/assets/78880c81-b179-4d57-b793-69fe084965cf)
+
+**- Caso de Prueba 3:** Ejecutado el 07/09/2024, resultado fallido. La interfaz no permite al usuario reproducir el video procesado.
+
+![image](https://github.com/user-attachments/assets/efd094da-fab7-4c55-96b5-8f63574ea375)
 
 **Reporte de errores:**
 - Error Caso 2: En el Caso de Prueba 2, no se muestra el mensaje de error adecuado para archivos con distintos formato del permitido.
