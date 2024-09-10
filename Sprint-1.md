@@ -132,13 +132,12 @@ Se hicieron las respectivas pruebas para cada caso.
 
 ![image](https://github.com/user-attachments/assets/78880c81-b179-4d57-b793-69fe084965cf)
 
-**- Caso de Prueba 3:** Ejecutado el 07/09/2024, resultado fallido. La interfaz no permite al usuario reproducir el video procesado.
+**- Caso de Prueba 3:** Ejecutado el 08/09/2024, resultado fallido. La interfaz no permite al usuario reproducir el video procesado.
 
 ![image](https://github.com/user-attachments/assets/efd094da-fab7-4c55-96b5-8f63574ea375)
 
 **Reporte de errores:**
-- Error Caso 2: En el Caso de Prueba 2, no se muestra el mensaje de error adecuado para archivos con distintos formato del permitido.
-- Error Caso 3: En el Caso de Prueba 3, no se permite la visualización del video en la interfaz luego de ser procesado.
+**- Error Caso 3:** En el Caso de Prueba 3, no se permite la visualización del video en la interfaz luego de ser procesado.
 
 ### **Ítem 3: Escenarios Diferentes para Cada Caso de Prueba**
 Para cada caso de prueba se cuentan con distintos escenarios.
