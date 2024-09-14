@@ -178,34 +178,18 @@ Se hicieron las respectivas pruebas para cada caso.
 ![image](https://github.com/user-attachments/assets/d01f9c78-43bc-434f-a141-63cbb0781d52)
 
 
-**- Caso de Prueba 2:** Ejecutado el 09/09/2024, resultado exitoso. El sistema muestra el mensaje de error adecuado para archivos no compatibles.
+**- Caso de Prueba 2:** Ejecutado el 14/09/2024, resultado valido. El sistema no tiene botones redundantes.
 
-![image](https://github.com/user-attachments/assets/78880c81-b179-4d57-b793-69fe084965cf)
+![image](https://github.com/user-attachments/assets/237e614c-5434-405c-aa94-4a1f3f967abe)
+![image](https://github.com/user-attachments/assets/9544104a-698b-4f07-b8e9-10665fa3cad7)
 
-**- Caso de Prueba 3:** Ejecutado el 10/09/2024, resultado exitoso. La interfaz permite al usuario reproducir el video procesado.
 
-![image](https://github.com/user-attachments/assets/54af55ad-81d6-4ace-ba07-76b2d3c6dc82)
 
 **Reporte de errores:**
 **No se presentaron errores en los casos de prueba.**
 
-### **Ítem 3: Escenarios Diferentes para Cada Caso de Prueba**
-Para cada caso de prueba se cuentan con distintos escenarios.
 
-**Caso de Prueba 1: Generación del Mapa de Calor.**
-- Escenario 1: Archivo cargado en formato MP4, mapa de calor se genera correctamente.
-- Escenario 2: Archivo cargado en formato AVI, mapa de calor se genera correctamente.
-- Escenario 3: Archivo cargado en formato JPG no compatible, se muestra un mensaje de error adecuado.
+### **Ítem 3: Conexión Lógica entre Historia de Usuario y Caso de Prueba**
 
-**Caso de Prueba 2: Manejo de errores.**
-- Escenario 1: Carga de video con formato adecuado, el proceso sigue sin problemas.
-- Escenario 2: Carga de un archivo no video, el sistema rechaza el archivo y muestra un error claro.
-
-**Caso de Prueba 3: Ver video desde interfaz.**
-- Escenario 1: Video procesado con éxito redirige a la interfaz de visualización, permite reproducir el archivo en la interfaz.
-
-### **Ítem 4: Conexión Lógica entre Historia de Usuario, Caso de Prueba y Reporte de Error**
-
-- Historia de Usuario (HU-03): Necesidad del encargado de visualizar las áreas más y menos frecuentadas en la tienda.
-- Casos de Prueba: Diseñados para asegurar que el sistema genera, muestra y actualiza el mapa de calor adecuadamente y que maneja errores relacionados con formatos de video y dispositivos.
-- Reporte de Errores: La documentación de errores está directamente vinculada a los escenarios planteados en los casos de prueba, garantizando que se aborden y solucionen los problemas de visualización y generación del mapa de calor.
+- Historia de Usuario (HU-19): Necesidad del encargado de visualizar las funcionalidades del sistema.
+- Casos de Prueba: Diseñados para asegurar que el sistema gsea comodo y sencillo de usar para el usuario.
