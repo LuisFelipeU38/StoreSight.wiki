@@ -229,3 +229,27 @@ Se hicieron las respectivas pruebas para cada caso.
 
 - Historia de Usuario (HU-20): Necesidad del usuario para iniciar sesion y tener un registro de sus interacciones pasadas con el sistema.
 - Casos de Prueba: Diseñados para asegurar que el sistema permite crear y acceder a cuentas, con el debido señalamiento si el cliente tiene un error de digitacion o no ha creado su cuenta.
+
+## d) **HU No.8 Rendimiento del sistema (NF)**
+
+### **Ítem 1: Casos de Prueba Funcional Asociados:**
+Se han definido y asociado 1 casos de prueba funcionales para esta historia de usuario.
+
+- Caso de Prueba 1: El sistema debe mostrar el video procesado en menos de 3 minutos
+
+### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
+Se hizo la prueba respectiva para el caso.
+
+**Evidencia de Ejecución:**
+**- Caso de Prueba 1:** Ejecutado el 15/09/2024, resultado exitoso. El sistema inicia procesa el video y se lo muestra al usuario en menos de 3 minutos.
+![image](https://github.com/user-attachments/assets/e16d75c1-074a-4045-9086-b31ec4ebd7f6)
+![image](https://github.com/user-attachments/assets/7dd7c018-6f7a-47a8-9600-5108c2aedacf)
+![Imagen de WhatsApp 2024-09-15 a las 16 07 30_854f245c](https://github.com/user-attachments/assets/ec14c76d-76f7-4a91-afb0-39d6331d30ab)
+
+**Reporte de errores:**
+**No se presentaron errores en los casos de prueba.**
+
+### **Ítem 3: Conexión Lógica entre Historia de Usuario y Caso de Prueba.
+
+- Historia de Usuario (HU-20): Necesidad del usuario para tener un procesamiento rapido de sus videos.
+- Casos de Prueba: Diseñados para asegurar que el sistema procese todo video que se suba en un tiempo prudente.
