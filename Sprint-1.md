@@ -193,3 +193,39 @@ Se hicieron las respectivas pruebas para cada caso.
 
 - Historia de Usuario (HU-19): Necesidad del encargado de visualizar las funcionalidades del sistema.
 - Casos de Prueba: Diseñados para asegurar que el sistema gsea comodo y sencillo de usar para el usuario.
+
+## c) **HU No.20 Implementacion Login/Logout**
+
+### **Ítem 1: Casos de Prueba Funcional Asociados:**
+Se han definido y asociado 3 casos de prueba funcionales para esta historia de usuario.
+
+- Caso de Prueba 1: Verificación de la correcta validacion interna de datos de acceso validos.
+- Caso de Prueba 2: Validación de mensajes de error cuando los datos de acceso son incorrectos.
+- Caso de Prueba 3: Verificacion de la correcta creacion de usuarios nuevos.
+
+### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
+Se hicieron las respectivas pruebas para cada caso.
+
+**Evidencia de Ejecución:**
+**- Caso de Prueba 1:** Ejecutado el 15/09/2024, resultado exitoso. El sistema inicia sesion con los datos de acceso correctos.
+
+![image](https://github.com/user-attachments/assets/216f3504-c0c4-47a2-aa21-a5c52689521c)
+![image](https://github.com/user-attachments/assets/5dee0414-2a16-4732-ba25-8f6ac7f3de0a)
+
+**- Caso de Prueba 2:** Ejecutado el 09/09/2024, resultado exitoso. El sistema muestra el mensaje de error indicando que los datos administrados son incorrectos.
+
+![image](https://github.com/user-attachments/assets/9aae1fc4-a4a1-42aa-bbbc-dbacf1a0abb3)
+![image](https://github.com/user-attachments/assets/919d775a-caf9-4bcc-9b42-48cf79a9f729)
+
+**- Caso de Prueba 3:** Ejecutado el 10/09/2024, resultado exitoso. El sistema crea un nuevo usuario.
+
+![image](https://github.com/user-attachments/assets/b9aeaace-0e55-4fe5-b9f3-d0db714c8057)
+![image](https://github.com/user-attachments/assets/062f4dd8-ed35-4422-8721-c7f409387539)
+
+**Reporte de errores:**
+**No se presentaron errores en los casos de prueba.**
+
+### **Ítem 3: Conexión Lógica entre Historia de Usuario y Caso de Prueba.
+
+- Historia de Usuario (HU-20): Necesidad del usuario para iniciar sesion y tener un registro de sus interacciones pasadas con el sistema.
+- Casos de Prueba: Diseñados para asegurar que el sistema permite crear y acceder a cuentas, con el debido señalamiento si el cliente tiene un error de digitacion o no ha creado su cuenta.
