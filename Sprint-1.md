@@ -212,12 +212,12 @@ Se hicieron las respectivas pruebas para cada caso.
 ![image](https://github.com/user-attachments/assets/216f3504-c0c4-47a2-aa21-a5c52689521c)
 ![image](https://github.com/user-attachments/assets/5dee0414-2a16-4732-ba25-8f6ac7f3de0a)
 
-**- Caso de Prueba 2:** Ejecutado el 09/09/2024, resultado exitoso. El sistema muestra el mensaje de error indicando que los datos administrados son incorrectos.
+**- Caso de Prueba 2:** Ejecutado el 15/09/2024, resultado exitoso. El sistema muestra el mensaje de error indicando que los datos administrados son incorrectos.
 
 ![image](https://github.com/user-attachments/assets/9aae1fc4-a4a1-42aa-bbbc-dbacf1a0abb3)
 ![image](https://github.com/user-attachments/assets/919d775a-caf9-4bcc-9b42-48cf79a9f729)
 
-**- Caso de Prueba 3:** Ejecutado el 10/09/2024, resultado exitoso. El sistema crea un nuevo usuario.
+**- Caso de Prueba 3:** Ejecutado el 15/09/2024, resultado exitoso. El sistema crea un nuevo usuario.
 
 ![image](https://github.com/user-attachments/assets/b9aeaace-0e55-4fe5-b9f3-d0db714c8057)
 ![image](https://github.com/user-attachments/assets/062f4dd8-ed35-4422-8721-c7f409387539)
