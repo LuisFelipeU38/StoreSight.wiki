@@ -233,7 +233,7 @@ Se hicieron las respectivas pruebas para cada caso.
 ## d) **HU No.8 Rendimiento del sistema (NF)**
 
 ### **Ítem 1: Casos de Prueba Funcional Asociados:**
-Se han definido y asociado 1 casos de prueba funcionales para esta historia de usuario.
+Se ha definido y asociado 1 caso de prueba funcional para esta historia de usuario.
 
 - Caso de Prueba 1: El sistema debe mostrar el video procesado en menos de 3 minutos
 
@@ -253,3 +253,25 @@ Se hizo la prueba respectiva para el caso.
 
 - Historia de Usuario (HU-20): Necesidad del usuario para tener un procesamiento rapido de sus videos.
 - Casos de Prueba: Diseñados para asegurar que el sistema procese todo video que se suba en un tiempo prudente.
+
+## e) **HU No.13 Notifiaciones de Procesamiento**
+
+### **Ítem 1: Casos de Prueba Funcional Asociados:**
+Se ha definido y asociado 1 caso de prueba funcional para esta historia de usuario.
+
+- Caso de Prueba 1: El sistema debe notificar en pantalla que el procesamiento ha sido completado
+
+### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
+Se hizo la prueba respectiva para el caso.
+
+**Evidencia de Ejecución:**
+**- Caso de Prueba 1:** Ejecutado el 15/09/2024, resultado exitoso. El sistema inicia notifica en pantalla cuando el video ha acabado de ser procesado.
+![image](https://github.com/user-attachments/assets/68208445-c49e-4a73-a490-0ad9c5737b79)
+
+**Reporte de errores:**
+**No se presentaron errores en los casos de prueba.**
+
+### **Ítem 3: Conexión Lógica entre Historia de Usuario y Caso de Prueba.
+
+- Historia de Usuario (HU-20): Necesidad del usuario de ser notificado cuando el sistema haya acabado, para que el ususario no pierda tiempo revisando multiples veces el sistema.
+- Casos de Prueba: Diseñados para asegurar que el sistema notifique efectivamente al usuario.
