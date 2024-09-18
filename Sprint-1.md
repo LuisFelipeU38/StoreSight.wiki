@@ -193,8 +193,8 @@ Para cada caso de prueba se cuentan con distintos escenarios.
 ### **Ítem 1: Casos de Prueba Funcional Asociados:**
 Se han definido y asociado 2 casos de prueba funcionales para esta historia de usuario.
 
-- Caso de Prueba 1: Verificación de que el usuario pueda acceder a la funcionalidad core en menos de 3 clicks
-- Caso de Prueba 2: Verificación de que en cada pestaña no haya botones reiterativos que hagan lo mismo y puedan generar confusion
+- Caso de Prueba 1: Verificación de que el usuario pueda acceder a la funcionalidad Core en menos de 3 clicks.
+- Caso de Prueba 2: Verificación de que en cada pestaña no haya botones reiterativos que hagan lo mismo y puedan generar confusión.
 
 ### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
 Se hicieron las respectivas pruebas para cada caso.
@@ -344,14 +344,14 @@ Para cada caso de prueba se cuentan con distintos escenarios.
 
 - Historia de Usuario (HU-02): Necesidad del encargado de la tienda de validar si su video es compatible con el sistema.
 - Casos de Prueba: Diseñados para asegurar que el sistema procesa el video correctamente cuando se sube en un formato compatible, y muestra al usuario que se ha cometido un error de formato en caso contrario.
-- Reporte de Errores: La documentación de errores está directamente vinculada a los escenarios planteados en los casos de prueba, garantizando que se aborden y solucionen los problemas de validacion de los videos.
+- Reporte de Errores: La documentación de errores está directamente vinculada a los escenarios planteados en los casos de prueba, garantizando que se aborden y solucionen los problemas de validación de los videos.
 
 ## g) **HU No.1 Subir video**
 
 ### **Ítem 1: Casos de Prueba Funcional Asociados:**
 Se han definido y asociado 2 casos de prueba funcionales para esta historia de usuario.
 
-- Caso de Prueba 1: Visualizacion de subida exitosa si el video es compatible.
+- Caso de Prueba 1: Visualización de subida exitosa si el video es compatible.
 - Caso de Prueba 2: Validación de mensajes de error cuando el archivo subido no es compatible.
 ### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
 Se hicieron las respectivas pruebas para cada caso.
