@@ -278,4 +278,7 @@ Se hizo la prueba respectiva para el caso.
 
 # **Checklist calidad del software**
 ## 1. **Análisis estático de código**
-- Para el análisis estático del código elegimos Flake8 por su capacidad de detectar problemas comunes en Python y su enfoque en las convenciones PEP8. Nos permite identificar errores de estilo y posibles errores lógicos de forma rápida, lo que mejora la calidad y consistencia del código.
+Para el análisis estático del código elegimos Flake8 por su capacidad de detectar problemas comunes en Python y su enfoque en las convenciones PEP8. Nos permite identificar errores de estilo y posibles errores lógicos de forma rápida, lo que mejora la calidad y consistencia del código.
+- Configuración recomendada por la comunidad evidenciada en el archivo setup.cfg en la raíz del proyecto ejecución de la herramienta con los siguientes resultados:
+
+![image](https://github.com/user-attachments/assets/1d00b30a-60a9-4823-9c8d-267178f485a4)
