@@ -445,4 +445,7 @@ Por ultimo, para reforzar este estándar de nombramiento, hemos integrado Flake8
 | Validación de Video             | Unitaria       | Realizamos una prueba unitaria ya que necesitamos asegurarnos de que el sistema pueda validar correctamente los archivos de video subidos. Esta prueba verifica individualmente las funciones responsables de validar el formato, la integridad y la duración del video, garantizando que los archivos cumplen con los requisitos establecidos antes de su procesamiento. |
 | Subir Video                     | Integración     | Realizamos una prueba de integración ya que la funcionalidad de subir video involucra varias partes del sistema, como la interfaz de usuario, la carga de archivos y el almacenamiento en el servidor. Necesitamos verificar que todos estos componentes interactúan correctamente para garantizar que el video se suba y almacene sin problemas. |
 
+# Evidencias de reuniones:
+![682f06c7-8da7-4653-938a-ac42b027e1db](https://github.com/user-attachments/assets/0f51d6e5-2774-442e-bc70-d06ffb2bb864)
 
+![984b10e9-1491-4cb7-b858-2dc9c92f76df](https://github.com/user-attachments/assets/914e826b-67d1-41bd-8a51-cbb2012ded4d)
