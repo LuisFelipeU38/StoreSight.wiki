@@ -125,7 +125,7 @@ Nuestro prototipo funcional está implementado en Flask y proporciona las siguie
 - **Análisis de código:** Flake8 para la verificación de estilo de código.
 - **Formateo de Código:** Black para mantener la consistencia en el formato del código.
 
-## **Enlace al Repositorio Público:** Puedes acceder al código fuente y a la aplicación en el siguiente enlace: [Repositorio Público] https://github.com/LuisFelipeU38/StoreSight.git.
+## **Enlace al Repositorio Público:** Puedes acceder al código fuente y a la aplicación en el siguiente enlace: [Repositorio Público](https://github.com/LuisFelipeU38/StoreSight.git).
 
 # **Diseño de casos de pruebas funcionales**
 
