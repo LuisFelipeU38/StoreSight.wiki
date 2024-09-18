@@ -271,7 +271,7 @@ Se hizo la prueba respectiva para el caso.
 **Reporte de errores:**
 **No se presentaron errores en los casos de prueba.**
 
-### **Ítem 3: Conexión Lógica entre Historia de Usuario y Caso de Prueba.
+### **Ítem 3: Conexión Lógica entre Historia de Usuario y Caso de Prueba**
 
-- Historia de Usuario (HU-20): Necesidad del usuario de ser notificado cuando el sistema haya acabado, para que el ususario no pierda tiempo revisando multiples veces el sistema.
+- Historia de Usuario (HU-20): Necesidad del usuario de ser notificado cuando el sistema haya acabado, para que el usuario no pierda tiempo revisando múltiples veces el sistema.
 - Casos de Prueba: Diseñados para asegurar que el sistema notifique efectivamente al usuario.
