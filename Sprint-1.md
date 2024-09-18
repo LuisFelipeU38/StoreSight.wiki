@@ -342,9 +342,9 @@ Para cada caso de prueba se cuentan con distintos escenarios.
 
 ### **Ítem 4: Conexión Lógica entre Historia de Usuario, Caso de Prueba y Reporte de Error**
 
-- Historia de Usuario (HU-02): Necesidad del encargado de la tienda de validar si su video es compatible con el siste,a.
+- Historia de Usuario (HU-02): Necesidad del encargado de la tienda de validar si su video es compatible con el sistema.
 - Casos de Prueba: Diseñados para asegurar que el sistema procesa el video correctamente cuando se sube en un formato compatible, y muestra al usuario que se ha cometido un error de formato en caso contrario.
-- Reporte de Errores: La documentación de errores está directamente vinculada a los escenarios planteados en los casos de prueba, garantizando que se aborden y solucionen los problemas de validacion de los videos.
+- Reporte de Errores: La documentación de errores está directamente vinculada a los escenarios planteados en los casos de prueba, garantizando que se aborden y solucionen los problemas de validación de los videos.
 
 # **Checklist calidad del software**
 ## 1. **Análisis estático de código**
@@ -376,7 +376,7 @@ También, es importante mencionar el uso de reglas que adoptamos:
 Por ultimo, para reforzar este estándar de nombramiento, hemos integrado Flake8 (mencionado anteriormente) en nuestro proceso de desarrollo. Esta herramienta de análisis estático verifica que el código siga las convenciones establecidas en PEP8, alertándonos cuando detecta errores de estilo o posibles problemas de legibilidad. Esto asegura que el código mantenga una calidad constante a lo largo del tiempo.
 **Referencias:** [Guía oficial de estilo de PEP8](https://peps.python.org/pep-0008/)
 
-# Pruebas Automaticas:
+# Pruebas Automáticas:
 | Funcionalidad                  | Tipo de prueba  | Justificación  |
 |---------------------------------|-----------------|----------------|
 | Implementación Login/Logout     | Unitaria       | Realizamos una prueba unitaria ya que necesitamos asegurarnos de que las funciones de autenticación y cierre de sesión funcionen correctamente de manera individual. Cada método de login/logout debe ser probado de forma aislada para detectar posibles errores en la lógica básica. |
