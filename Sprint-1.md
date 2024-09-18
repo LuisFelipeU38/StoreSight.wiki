@@ -107,7 +107,22 @@ Los precios se establecerán en función del tamaño de la tienda y el volumen d
 Esperamos alcanzar un punto de equilibrio en el segundo año de operaciones, con un crecimiento continuo en la base de clientes.
 
 ### **Necesidades de Financiamiento:**
-Se necesitará una inversión inicial para el desarrollo del software y la infraestructura, estimada en [monto].
+stimación de Costos del Proyecto de Computer Vision
+
+Calculamos y simulamos los costos del proyecto considerando varios factores, incluyendo salarios y costos de software. A continuación, presentamos una estimación aproximada para este tipo de proyecto en un escenario académico o simulado:
+
+Costos de Personal:
+
+Desarrolladores (2 personas): Suponiendo un costo mensual de $1,500 por desarrollador, y una duración del proyecto de 6 meses.
+$1,500 * 2 * 6 = $18,000
+Arquitecto (1 persona): Suponiendo un costo mensual de $2,000 y 6 meses de proyecto.
+$2,000 * 6 = $12,000
+Scrum Master (1 persona): Suponiendo un costo mensual de $1,700 y 6 meses de proyecto.
+$1,700 * 6 = $10,200
+Analista (1 persona): Suponiendo un costo mensual de $1,500 y 6 meses de proyecto.
+$1,500 * 6 = $9,000
+Total de Costos de Personal:
+$18,000 + $12,000 + $10,200 + $9,000 = $49,200
 
 # **Prototipo funcional del proyecto:**
 
