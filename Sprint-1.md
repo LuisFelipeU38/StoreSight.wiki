@@ -282,3 +282,16 @@ Para el análisis estático del código elegimos Flake8 por su capacidad de dete
 - Configuración recomendada por la comunidad evidenciada en el archivo setup.cfg en la raíz del proyecto ejecución de la herramienta con los siguientes resultados:
 
 ![image](https://github.com/user-attachments/assets/1d00b30a-60a9-4823-9c8d-267178f485a4)
+
+Para el formateo de código y corrección automática de errores estéticos evidenciados se hace uso de Black, este es un formateador de código que sobrescribe los archivos y garantiza que todo el código siga el mismo estilo.
+
+- Ejecución de black luego de instalarlo en el entorno del proyecto:
+
+![image](https://github.com/user-attachments/assets/8fdca808-e84e-44f3-b913-aa26549e3123)
+
+- Ejecución de Flake8 para evidenciar la corrección de errores:
+
+![image](https://github.com/user-attachments/assets/b78669f0-5683-43e0-9ced-bf746bd2a5fd)
+
+
+
