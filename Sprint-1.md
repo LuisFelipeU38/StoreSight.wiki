@@ -166,7 +166,7 @@ Para cada caso de prueba se cuentan con distintos escenarios.
 Se han definido y asociado 2 casos de prueba funcionales para esta historia de usuario.
 
 - Caso de Prueba 1: Verificación de que el usuario pueda acceder a la funcionalidad core en menos de 3 clicks
-- Caso de Prueba 2: Verificacion de que en cada pestaña no haya botones reiterativos que hagan lo mismo y puedan generar confusion
+- Caso de Prueba 2: Verificación de que en cada pestaña no haya botones reiterativos que hagan lo mismo y puedan generar confusion
 
 ### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
 Se hicieron las respectivas pruebas para cada caso.
@@ -192,22 +192,22 @@ Se hicieron las respectivas pruebas para cada caso.
 ### **Ítem 3: Conexión Lógica entre Historia de Usuario y Caso de Prueba**
 
 - Historia de Usuario (HU-19): Necesidad del encargado de visualizar las funcionalidades del sistema.
-- Casos de Prueba: Diseñados para asegurar que el sistema gsea comodo y sencillo de usar para el usuario.
+- Casos de Prueba: Diseñados para asegurar que el sistema sea cómodo y sencillo de usar para el usuario.
 
-## c) **HU No.20 Implementacion Login/Logout**
+## c) **HU No.20 Implementación Login/Logout**
 
 ### **Ítem 1: Casos de Prueba Funcional Asociados:**
 Se han definido y asociado 3 casos de prueba funcionales para esta historia de usuario.
 
-- Caso de Prueba 1: Verificación de la correcta validacion interna de datos de acceso validos.
+- Caso de Prueba 1: Verificación de la correcta validación interna de datos de acceso validos.
 - Caso de Prueba 2: Validación de mensajes de error cuando los datos de acceso son incorrectos.
-- Caso de Prueba 3: Verificacion de la correcta creacion de usuarios nuevos.
+- Caso de Prueba 3: Verificación de la correcta creación de usuarios nuevos.
 
 ### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
 Se hicieron las respectivas pruebas para cada caso.
 
 **Evidencia de Ejecución:**
-**- Caso de Prueba 1:** Ejecutado el 15/09/2024, resultado exitoso. El sistema inicia sesion con los datos de acceso correctos.
+**- Caso de Prueba 1:** Ejecutado el 15/09/2024, resultado exitoso. El sistema inicia sesión con los datos de acceso correctos.
 
 ![image](https://github.com/user-attachments/assets/216f3504-c0c4-47a2-aa21-a5c52689521c)
 ![image](https://github.com/user-attachments/assets/5dee0414-2a16-4732-ba25-8f6ac7f3de0a)
@@ -227,8 +227,8 @@ Se hicieron las respectivas pruebas para cada caso.
 
 ### **Ítem 3: Conexión Lógica entre Historia de Usuario y Caso de Prueba.
 
-- Historia de Usuario (HU-20): Necesidad del usuario para iniciar sesion y tener un registro de sus interacciones pasadas con el sistema.
-- Casos de Prueba: Diseñados para asegurar que el sistema permite crear y acceder a cuentas, con el debido señalamiento si el cliente tiene un error de digitacion o no ha creado su cuenta.
+- Historia de Usuario (HU-20): Necesidad del usuario para iniciar sesión y tener un registro de sus interacciones pasadas con el sistema.
+- Casos de Prueba: Diseñados para asegurar que el sistema permite crear y acceder a cuentas, con el debido señalamiento si el cliente tiene un error de digitación o no ha creado su cuenta.
 
 ## d) **HU No.8 Rendimiento del sistema (NF)**
 
@@ -251,10 +251,10 @@ Se hizo la prueba respectiva para el caso.
 
 ### **Ítem 3: Conexión Lógica entre Historia de Usuario y Caso de Prueba.
 
-- Historia de Usuario (HU-20): Necesidad del usuario para tener un procesamiento rapido de sus videos.
+- Historia de Usuario (HU-20): Necesidad del usuario para tener un procesamiento rápido de sus videos.
 - Casos de Prueba: Diseñados para asegurar que el sistema procese todo video que se suba en un tiempo prudente.
 
-## e) **HU No.13 Notifiaciones de Procesamiento**
+## e) **HU No.13 Notificaciones de Procesamiento**
 
 ### **Ítem 1: Casos de Prueba Funcional Asociados:**
 Se ha definido y asociado 1 caso de prueba funcional para esta historia de usuario.
@@ -293,5 +293,17 @@ Para el formateo de código y corrección automática de errores estéticos evid
 
 ![image](https://github.com/user-attachments/assets/b78669f0-5683-43e0-9ced-bf746bd2a5fd)
 
+## 2. **Estándares de nombramiento**
+Hemos adoptado el estándar PEP8 de Python para garantizar la claridad, legibilidad y consistencia en el código. PEP8 es el estándar oficial de estilo de código de Python y está ampliamente reconocido por la comunidad, lo que facilita la colaboración y el mantenimiento del proyecto. A continuación, detallaremos como el uso de PEP8 proporciona ventajas para el proyecto:
+- **Claridad:** Ayuda a que el código sea más fácil de leer para otros desarrolladores, lo que facilita su comprensión.
+- **Colaboración:** Dado que es un estándar reconocido, cualquier desarrollador familiarizado con Python puede contribuir sin tener que adaptarse a un nuevo estilo de código.
+- **Mantenimiento:** Un código bien estructurado y consistente es más fácil de mantener y depurar a lo largo del ciclo de vida del proyecto.
+También, es importante mencionar el uso de reglas que adoptamos:
+- **Variables y funciones:** Usamos snake_case para mantener la coherencia en los nombres de variables y funciones. Ejemplos: heatmap_obj, generate_report.
+- **Clases:** Utilizamos CamelCase para la definición de clases, siguiendo las recomendaciones de PEP8. Ejemplos: UserProfile, ReportGenerator.
+- **Constantes:** Se nombran usando mayúsculas con guiones bajos para distinguirlas claramente del resto de las variables. Ejemplos: MAX_SIZE, DEFAULT_TIMEOUT.
+Por ultimo, para reforzar este estándar de nombramiento, hemos integrado Flake8 (mencionado anteriormente) en nuestro proceso de desarrollo. Esta herramienta de análisis estático verifica que el código siga las convenciones establecidas en PEP8, alertándonos cuando detecta errores de estilo o posibles problemas de legibilidad. Esto asegura que el código mantenga una calidad constante a lo largo del tiempo.
+**Referencias:** 
+- [Guía oficial de estilo de PEP8](https://peps.python.org/pep-0008/)
 
 
