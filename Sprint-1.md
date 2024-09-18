@@ -127,6 +127,16 @@ Nuestro prototipo funcional está implementado en Flask y proporciona las siguie
 
 ## **Enlace al Repositorio Público:** Puedes acceder al código fuente y a la aplicación en el siguiente enlace: [Repositorio Público](https://github.com/LuisFelipeU38/StoreSight.git).
 
+## Rúbricas del Insumo de Prueba de Usabilidad: Diseño de Interacción (Interfaz Objetivo)
+| Rúbrica                              | Definición                                                                                                                                               | Peso (%) |
+|--------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
+| Diseño centrado en el usuario        | Evalúa el grado en que el diseño del prototipo se centra en las necesidades y características del usuario final. ¿Qué datos soporta la interfaz? o mejor: ¿en qué datos se basaron para construir la interfaz? (así sean genéricos) | 30       |
+| Creatividad e Innovación             | Valora la originalidad y la innovación en el diseño de la solución basado en la interpretación de lineamientos de usabilidad incluidos en la propuesta. | 20       |
+| Viabilidad técnica y funcionalidad   | Mide si el prototipo es técnicamente viable y las funciones propuestas son realistas y coherentes.                                                      | 25       |
+| Calidad estética del prototipo       | Evalúa la calidad visual y estética del diseño del prototipo.                                                                                          | 25       |
+
+
+
 # **Diseño de casos de pruebas funcionales**
 
 ## a) **HU No.3 Visualización de Zonas de Calor**
