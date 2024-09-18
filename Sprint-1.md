@@ -275,3 +275,7 @@ Se hizo la prueba respectiva para el caso.
 
 - Historia de Usuario (HU-20): Necesidad del usuario de ser notificado cuando el sistema haya acabado, para que el usuario no pierda tiempo revisando múltiples veces el sistema.
 - Casos de Prueba: Diseñados para asegurar que el sistema notifique efectivamente al usuario.
+
+# **Checklist calidad del software**
+## 1. **Análisis estático de código**
+- Para el análisis estático del código elegimos Flake8 por su capacidad de detectar problemas comunes en Python y su enfoque en las convenciones PEP8. Nos permite identificar errores de estilo y posibles errores lógicos de forma rápida, lo que mejora la calidad y consistencia del código.
