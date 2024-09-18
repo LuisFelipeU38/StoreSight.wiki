@@ -143,14 +143,14 @@ Nuestro prototipo funcional está implementado en Flask y proporciona las siguie
 ## **Enlace al Repositorio Público:** Puedes acceder al código fuente y a la aplicación en el siguiente enlace: [Repositorio Público](https://github.com/LuisFelipeU38/StoreSight.git).
 
 ## Rúbricas del Insumo de Prueba de Usabilidad: Diseño de Interacción (Interfaz Objetivo)
-| Rúbrica                              | Definición                                                                                                                                               | Peso (%) |
-|--------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
-| Diseño centrado en el usuario        | El diseño de la página se enfoca en su mayoría en las necesidades del usuario y las funcionalidades, que en este caso es el subir videos para su posterior análisis. Además, es capaz de soportar archivos en formato de video para su subida y visualización web y generar imágenes a partir del video.
-Para la construcción de esta interfaz nos basamos en una encuesta que hicimos a distintos dueños de tiendas y conocer que funcionalidades usarían y a cuáles verían más útiles.
-| 30       |
+
+| Rúbrica                              | Definición                                                                                                                                                                                                                       | Peso (%) |
+|--------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
+| Diseño centrado en el usuario        | El diseño de la página se enfoca en su mayoría en las necesidades del usuario y las funcionalidades, que en este caso es el subir videos para su posterior análisis. Además, es capaz de soportar archivos en formato de video para su subida y visualización web y generar imágenes a partir del video. Para la construcción de esta interfaz nos basamos en una encuesta que hicimos a distintos dueños de tiendas para conocer qué funcionalidades usarían y cuáles verían más útiles. | 30       |
 | Creatividad e Innovación             | Consideramos que nuestra solución es innovadora porque combina una interfaz de uso intuitivo con un enfoque único en el análisis de videos preexistentes. Además, a medida que avancemos con el desarrollo del proyecto, podremos integrar más funcionalidades relacionadas con el análisis histórico de los datos, lo cual representa una diferenciación clave respecto a otras soluciones en el mercado. | 20       |
-| Viabilidad técnica y funcionalidad   | El prototipo es viable en este momento y las funciones que definimos para este primer sprint son viables y fueron implementadas satisfactoriamente, también creemos que las funcionalidades aun no implementadas que planteamos podrán ser implementadas de manera adecuada en el futuro.                                                      | 25       |
-| Calidad estética del prototipo       | Inicialmente nos enfocamos en crear un prototipo funcional, por lo que en el apartado estético y visual no nos hemos enfocado mucho siendo de momento minimalista y no con mucho detalle visual, pero para próximas entregas lo mejoraremos y le daremos mas peso una vez tengamos establecido lo funcional.                                                                                          | 25       |
+| Viabilidad técnica y funcionalidad   | El prototipo es viable en este momento y las funciones que definimos para este primer sprint son viables y fueron implementadas satisfactoriamente. También creemos que las funcionalidades aún no implementadas que planteamos podrán ser desarrolladas de manera adecuada en el futuro. | 25       |
+| Calidad estética del prototipo       | Inicialmente nos enfocamos en crear un prototipo funcional, por lo que en el apartado estético y visual no nos hemos enfocado mucho, siendo de momento minimalista y sin mucho detalle visual. Para próximas entregas, lo mejoraremos y le daremos más peso una vez tengamos establecida la funcionalidad. | 25       |
+
 
 
 
