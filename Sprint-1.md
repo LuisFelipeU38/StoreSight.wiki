@@ -303,7 +303,6 @@ También, es importante mencionar el uso de reglas que adoptamos:
 - **Clases:** Utilizamos CamelCase para la definición de clases, siguiendo las recomendaciones de PEP8. Ejemplos: UserProfile, ReportGenerator.
 - **Constantes:** Se nombran usando mayúsculas con guiones bajos para distinguirlas claramente del resto de las variables. Ejemplos: MAX_SIZE, DEFAULT_TIMEOUT.
 Por ultimo, para reforzar este estándar de nombramiento, hemos integrado Flake8 (mencionado anteriormente) en nuestro proceso de desarrollo. Esta herramienta de análisis estático verifica que el código siga las convenciones establecidas en PEP8, alertándonos cuando detecta errores de estilo o posibles problemas de legibilidad. Esto asegura que el código mantenga una calidad constante a lo largo del tiempo.
-**Referencias:** 
-- [Guía oficial de estilo de PEP8](https://peps.python.org/pep-0008/)
+**Referencias:** [Guía oficial de estilo de PEP8](https://peps.python.org/pep-0008/)
 
 
