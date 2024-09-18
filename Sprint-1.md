@@ -109,6 +109,24 @@ Esperamos alcanzar un punto de equilibrio en el segundo año de operaciones, con
 ### **Necesidades de Financiamiento:**
 Se necesitará una inversión inicial para el desarrollo del software y la infraestructura, estimada en [monto].
 
+# **Prototipo funcional del proyecto:**
+
+## **Descripción:**
+
+Nuestro prototipo funcional está implementado en Flask y proporciona las siguientes funcionalidades principales como parte del Sprint 1:
+- **Inicio de sesión y cierre de sesión:** Permite a los usuarios autenticarse en la aplicación y cerrar sesión de manera segura.
+- **Subida y visualización de videos procesados:** Los usuarios pueden subir videos, que serán procesados por la aplicación. Los resultados del procesamiento se visualizan a través de la interfaz.
+- **Notificaciones y alertas:** La aplicación notifica al usuario sobre el éxito del procesamiento del video y muestra alertas en caso de formatos de archivo no válidos o credenciales incorrectas durante el inicio de sesión.
+- **Análisis de datos:** Proporciona una funcionalidad básica para visualizar los resultados del análisis de datos generados a partir del video procesado.
+
+## **Arquitecturas y tecnologías usadas:**
+- **Lenguajes:** Python, HTML.
+- **Framework:** Flask (Python)
+- **Análisis de código:** Flake8 para la verificación de estilo de código.
+- **Formateo de Código:** Black para mantener la consistencia en el formato del código.
+
+## **Enlace al Repositorio Público:** Puedes acceder al código fuente y a la aplicación en el siguiente enlace: [Repositorio Público] https://github.com/LuisFelipeU38/StoreSight.git.
+
 # **Diseño de casos de pruebas funcionales**
 
 ## a) **HU No.3 Visualización de Zonas de Calor**
