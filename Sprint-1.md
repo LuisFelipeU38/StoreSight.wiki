@@ -344,7 +344,48 @@ Para cada caso de prueba se cuentan con distintos escenarios.
 
 - Historia de Usuario (HU-02): Necesidad del encargado de la tienda de validar si su video es compatible con el sistema.
 - Casos de Prueba: Diseñados para asegurar que el sistema procesa el video correctamente cuando se sube en un formato compatible, y muestra al usuario que se ha cometido un error de formato en caso contrario.
-- Reporte de Errores: La documentación de errores está directamente vinculada a los escenarios planteados en los casos de prueba, garantizando que se aborden y solucionen los problemas de validación de los videos.
+- Reporte de Errores: La documentación de errores está directamente vinculada a los escenarios planteados en los casos de prueba, garantizando que se aborden y solucionen los problemas de validacion de los videos.
+
+## g) **HU No.1 Subir video**
+
+### **Ítem 1: Casos de Prueba Funcional Asociados:**
+Se han definido y asociado 2 casos de prueba funcionales para esta historia de usuario.
+
+- Caso de Prueba 1: Visualizacion de subida exitosa si el video es compatible.
+- Caso de Prueba 2: Validación de mensajes de error cuando el archivo subido no es compatible.
+### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
+Se hicieron las respectivas pruebas para cada caso.
+
+**Evidencia de Ejecución:**
+**- Caso de Prueba 1:** Ejecutado el 17/09/2024, resultado exitoso. El sistema muestra el video subido cuando es un archivo compatible.
+
+![image](https://github.com/user-attachments/assets/e16d75c1-074a-4045-9086-b31ec4ebd7f6)
+
+**- Caso de Prueba 2:** Ejecutado el 17/09/2024, resultado exitoso. El sistema muestra el mensaje de error adecuado para archivos no compatibles.
+
+![image](https://github.com/user-attachments/assets/78880c81-b179-4d57-b793-69fe084965cf)
+
+**Reporte de errores:**
+**No se presentaron errores en los casos de prueba.**
+
+### **Ítem 3: Escenarios Diferentes para Cada Caso de Prueba**
+Para cada caso de prueba se cuentan con distintos escenarios.
+
+**Caso de Prueba 1: subida correcta de video.**
+- Escenario 1: Archivo cargado en formato MP4, el video es procesado correctamente.
+- Escenario 2: Archivo cargado en formato AVI, el video es procesado correctamente.
+- Escenario 3: Archivo cargado en formato JPG no compatible, se muestra un mensaje de error adecuado.
+
+**Caso de Prueba 2: Manejo de errores.**
+- Escenario 1: Carga de video con formato adecuado, el proceso sigue sin problemas.
+- Escenario 2: Carga de un archivo no video, el sistema rechaza el archivo y muestra un error claro.
+
+
+### **Ítem 4: Conexión Lógica entre Historia de Usuario, Caso de Prueba y Reporte de Error**
+
+- Historia de Usuario (HU-01): Necesidad del encargado de la tienda de subir un video al sistema.
+- Casos de Prueba: Diseñados para asegurar que el sistema procesa el video correctamente cuando se sube en un formato compatible, y muestra al usuario que se ha cometido un error de formato en caso contrario.
+- Reporte de Errores: La documentación de errores está directamente vinculada a los escenarios planteados en los casos de prueba, garantizando que se aborden y solucionen los problemas relacionados a la subida de videos.
 
 # **Checklist calidad del software**
 ## 1. **Análisis estático de código**
