@@ -30,12 +30,10 @@
 | EQUIPOS                                      | 3.000                             |       |
 | SOFTWARE                                     | 2.000                             |       |
 | MATERIALES                                   | 1.500                             |       |
-| SALIDAS DE CAMPO                             | 1.000                             |       |
 | MATERIAL BIBLIOGRÁFICO                       | 500                               |       |
 | PUBLICACIONES, PATENTES O REGISTRO DE SOFTWARE | 2.000                             |       |
 | SERVICIOS TÉCNICOS                           | 1.500                             |       |
-| VIAJES                                       | 1.000                             |       |
-| **TOTAL**                                    |                                  | 17.500|
+| **TOTAL**                                    |                                  | 14.500|
 
 ## Presupuesto de la Operación
 
