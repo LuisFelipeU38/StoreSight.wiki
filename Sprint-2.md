@@ -100,6 +100,13 @@ $100 por análisis.
 
 | **Tarea**                                           | **Descripción**                                        | **Duración Estimada** | **Estado**  |
 |-----------------------------------------------------|-------------------------------------------------------|-----------------------|-------------|
+| **Subir video**                                     | Desarrollo de la funcionalidad para subir videos.    | 1 semana              | Cerrado     |
+| **Validación de video**                             | Implementación de la validación de videos subidos.   | 2 semanas             | Cerrado     |
+| **Visualización de Zonas de Calor**                | Desarrollo de la funcionalidad para visualizar zonas de calor. | 2 semanas             | Cerrado     |
+| **Rendimiento del Sistema**                         | Asegurarse de que el sistema funcione de manera óptima. | 1 semana              | Cerrado     |
+| **Notificaciones de Procesamiento**                 | Implementación de notificaciones para el procesamiento de videos. | 1 semana              | Cerrado     |
+| **Interfaz de Usuario Funcional**                   | Desarrollo de una interfaz de usuario funcional.      | 3 semanas             | Cerrado     |
+| **Implementación Login/Logout**                     | Desarrollo de las funcionalidades de inicio y cierre de sesión. | 2 semanas             | Cerrado     |
 | **Gestión de Usuarios**                              | Implementación de la funcionalidad para la gestión de usuarios. | 2 semanas             | En Progreso |
 | **Interfaz de Usuario Amigable**                    | Diseño y desarrollo de una interfaz intuitiva para el usuario.   | 3 semanas             | Pendiente   |
 | **Filtrado de Clientes**                             | Desarrollo de la funcionalidad para filtrar clientes.           | 2 semanas             | Pendiente   |
@@ -122,4 +129,5 @@ $100 por análisis.
 - **Equipo de Desarrollo**: Desarrolladores para implementar las funcionalidades.
 - **Herramientas de Desarrollo**: Software y herramientas necesarias para la implementación.
 - **Infraestructura de Servidores**: Servidores para alojar el sistema y asegurar su disponibilidad.
+
 
