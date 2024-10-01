@@ -58,7 +58,11 @@
 # Primer Año de Operación
 
 ## Producto o Servicio
-Análisis de tráfico de clientes.
+**Análisis del tráfico de clientes:** Ofrecemos un servicio integral que incluye:
+- Análisis del tráfico de clientes.
+- Identificación de productos favoritos.
+- Localización de lugares más frecuentados por los clientes.
+- Informe detallado sobre los productos más vendidos y los lugares con mayor afluencia de clientes.
 
 ## Valor por Unidad o Cliente
 $100 por análisis.
