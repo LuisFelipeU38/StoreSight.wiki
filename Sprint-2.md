@@ -97,10 +97,29 @@ $100 por análisis.
 # Implementación
 
 ## Cronograma
-- Definir un cronograma realista con fechas para cada fase del proyecto (desarrollo, pruebas, lanzamiento).
+
+| **Tarea**                                           | **Descripción**                                        | **Duración Estimada** | **Estado**  |
+|-----------------------------------------------------|-------------------------------------------------------|-----------------------|-------------|
+| **Gestión de Usuarios**                              | Implementación de la funcionalidad para la gestión de usuarios. | 2 semanas             | En Progreso |
+| **Interfaz de Usuario Amigable**                    | Diseño y desarrollo de una interfaz intuitiva para el usuario.   | 3 semanas             | Pendiente   |
+| **Filtrado de Clientes**                             | Desarrollo de la funcionalidad para filtrar clientes.           | 2 semanas             | Pendiente   |
+| **Recomendación de Reacomodación de Productos**     | Implementación de un sistema que recomiende productos según el tráfico. | 3 semanas             | Pendiente   |
+| **Exportación de Reportes**                          | Desarrollo de la funcionalidad para exportar reportes de análisis.   | 2 semanas             | Pendiente   |
+| **Generación de Reportes**                           | Implementación de la generación de reportes detallados.           | 2 semanas             | Pendiente   |
+| **Comparación de Reportes Históricos**               | Funcionalidad para comparar reportes de diferentes periodos.       | 2 semanas             | Pendiente   |
+| **Mantenimiento del Sistema**                         | Establecer un plan para el mantenimiento regular del sistema.        | 1 semana              | Pendiente   |
+| **Seguridad de los Datos**                           | Implementación de medidas de seguridad para proteger los datos.      | 3 semanas             | Pendiente   |
+| **Escalabilidad del Sistema**                        | Asegurar que el sistema pueda escalar según la demanda.            | 2 semanas             | Pendiente   |
+| **Disponibilidad del Sistema**                       | Establecer protocolos para garantizar la disponibilidad del sistema. | 2 semanas             | Pendiente   |
 
 ## Hitos Clave
-- Lanzamiento de la plataforma, primer análisis de video exitoso, obtención de los primeros 10 clientes.
+- **Finalización de la Gestión de Usuarios**: Asegurarse de que los usuarios puedan registrarse y gestionar sus perfiles.
+- **Lanzamiento de la Interfaz de Usuario**: Completar el diseño y lanzamiento de la interfaz amigable.
+- **Entrega de Reportes**: Implementación de la generación y exportación de reportes para los usuarios.
+- **Sistema Escalable y Seguro**: Garantizar que el sistema sea escalable y cuente con medidas de seguridad adecuadas.
 
 ## Recursos Necesarios
-- Personal, software, publicidad, y materiales promocionales.
+- **Equipo de Desarrollo**: Desarrolladores para implementar las funcionalidades.
+- **Herramientas de Desarrollo**: Software y herramientas necesarias para la implementación.
+- **Infraestructura de Servidores**: Servidores para alojar el sistema y asegurar su disponibilidad.
+
