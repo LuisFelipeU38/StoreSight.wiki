@@ -1,26 +1,26 @@
-## Esquema plan de negocios:
-# Estrategia de Marketing y Ventas
+# Esquema plan de negocios:
+## Estrategia de Marketing y Ventas
 
-## Plan de Marketing
+### Plan de Marketing
 - **Objetivo de Marketing:** Aumentar la visibilidad del producto entre los dueños y gerentes de tiendas mediante campañas en redes sociales y presentaciones directas.
 - **Estrategia de Contenido:** Crear contenido educativo sobre la importancia del análisis de tráfico de clientes, distribuyendo blogs, videos y casos de estudio.
 - **Publicidad en Redes Sociales:** Usar plataformas como Facebook e Instagram para promocionar el producto mediante anuncios dirigidos.
 - **Email Marketing:** Enviar newsletters a potenciales clientes con actualizaciones del producto y testimonios de usuarios.
 
-## Ventas y Distribución
+### Ventas y Distribución
 - **Canales de Venta:** Ventas directas a través del sitio web, así como mediante un equipo de ventas que realizará presentaciones en tiendas.
 - **Distribución:** Los servicios se ofrecerán online, permitiendo a los clientes cargar videos y recibir análisis a través de una plataforma web.
 
-## Estrategia de Precios
+### Estrategia de Precios
 - **Modelo de Suscripción:** Ofrecer un plan mensual con diferentes niveles según el volumen de análisis requerido (básico, intermedio y premium).
 - **Precios Introductorios:** Descuentos para nuevos clientes durante los primeros tres meses para fomentar la prueba del servicio.
 
-# Finanzas
+## Finanzas
 
-## Proyecciones Financieras
+### Proyecciones Financieras
 - Estimación de ingresos y gastos para el primer año de operaciones con un crecimiento esperado del 20% mensual tras la captación inicial de clientes.
 
-## Presupuesto Pre-operación
+### Presupuesto Pre-operación
 
 | RUBROS                                       | FUENTES                          | TOTAL |
 |----------------------------------------------|----------------------------------|-------|
@@ -49,22 +49,22 @@
 | Gastos de marketing            | 500           |
 | **Total Costos Fijos**        | **4.300**     |
 
-### Costos Variables:
+#### Costos Variables:
 
 | Rubro                          | Valor por unidad |
 |--------------------------------|------------------|
 | Análisis de video (por video) | 15               |
 | Soporte técnico (por cliente)  | 10               |
 
-# Primer Año de Operación
+## Primer Año de Operación
 
-## Producto o Servicio
+### Producto o Servicio
 Análisis de tráfico de clientes.
 
-## Valor por Unidad o Cliente
+### Valor por Unidad o Cliente
 $100 por análisis.
 
-### Proyección en el Primer Año de Operación:
+#### Proyección en el Primer Año de Operación:
 
 | Mes | Clientes o Ventas Estimados | Ingresos | Egresos | Total |
 |-----|-----------------------------|----------|---------|-------|
@@ -81,22 +81,22 @@ $100 por análisis.
 | 11  | 60                          | $6.000   | $6.000  | $0    |
 | 12  | 70                          | $7.000   | $7.000  | $0    |
 
-## Balance y Punto de Equilibrio
+### Balance y Punto de Equilibrio
 - Calcular y graficar el punto de equilibrio cuando los ingresos igualen a los egresos.
 
-## Necesidades de Financiamiento
+### Necesidades de Financiamiento
 - Recursos para cubrir los costos de inicio y operativos, posibles fuentes incluyen:
   - Créditos bancarios.
   - Aportes de socios.
   - Venta de un porcentaje de la compañía.
 
-# Implementación
+## Implementación
 
-## Cronograma
+### Cronograma
 - Definir un cronograma realista con fechas para cada fase del proyecto (desarrollo, pruebas, lanzamiento).
 
-## Hitos Clave
+### Hitos Clave
 - Lanzamiento de la plataforma, primer análisis de video exitoso, obtención de los primeros 10 clientes.
 
-## Recursos Necesarios
+### Recursos Necesarios
 - Personal, software, equipos, publicidad, y materiales promocionales.
