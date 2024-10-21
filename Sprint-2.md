@@ -1,4 +1,57 @@
-# Estrategia de Marketing y Ventas
+# **Plan de negocios V2**
+
+## 1. **Resumen Ejecutivo**
+
+### **Descripción del Negocio:**
+El negocio se enfoca en ofrecer un sistema para analizar el tráfico de clientes en tiendas y supermercados. Usamos algoritmos de inteligencia artificial para usar los videos de las cámaras de seguridad que ya están instaladas en las tiendas. Con este sistema, podemos generar datos muy útiles sobre cómo se mueven los clientes: por dónde suelen caminar, dónde tienden a detenerse, qué productos miran más, y cuánto tiempo pasan en diferentes zonas del lugar.
+Toda esta información se presenta en reportes detallados, incluyendo mapas de calor, gráficos sobre las zonas más populares, y recomendaciones específicas para que las tiendas puedan mejorar la distribución de sus productos y del espacio. De esta forma, ayudamos a mejorar la eficiencia operativa y, en última instancia, aumentar las ventas. Además, nuestro sistema detecta oportunidades para crear campañas de marketing más efectivas y mejora la experiencia del cliente, adaptando la tienda mejor a sus hábitos de compra.
+
+### **Fundadores/Equipo de Gestión:**
+
+| Integrante                | Rol            | Contacto                      |
+|---------------------------|-----------------|-------------------------------|
+| David Londono Sánchez     | Desarrollador    | Email: dlondonos2@eafit.edu.co|
+| David Álvarez Grisales    | Analista         | Email: dalvarezg@eafit.edu.co |
+| Sara Domínguez Robledo    | Arquitecto       | Email: sdominguer@eafit.edu.co|
+| Daniela Arango Gutiérrez  | Tester           | Email: darangog2@eafit.edu.co |
+| Luis Felipe Urquijo Vargas| Scrum Master     | Email: lfurquijov@eafit.edu.co|
+
+
+### **Productos/Servicios:**
+El producto principal es un software de análisis de tráfico de clientes que procesa y analiza los videos preexistentes de cámaras de seguridad. A partir de estos análisis, se generan reportes detallados que permiten visualizar el comportamiento del cliente dentro de la tienda. Estos reportes incluyen:
+•	Mapas de Calor: Representaciones visuales de las zonas de la tienda con mayor y menor afluencia de clientes, permitiendo a los gerentes identificar áreas que requieren redistribución de productos o mejorar su visibilidad.
+•	Gráficos de Interacción con Zonas: Información detallada sobre la frecuencia con la que los clientes visitan ciertas zonas de la tienda, lo cual permite identificar qué áreas generan más interés y cuáles necesitan ser optimizadas.
+
+
+### **Mercado Objetivo:**
+Nuestro mercado objetivo incluye a gerentes de tiendas y supermercados pequeños, que busquen mejorar la eficiencia de la distribución de productos, maximizar las ventas y ofrecer una experiencia más satisfactoria al cliente mediante el análisis de patrones de movimiento dentro de sus tiendas. Además, nuestro producto es util para los equipos de marketing de las cadenas de tiendas, que pueden beneficiarse de datos precisos para la planificación de promociones.
+
+
+### **Competencia:**
+Existen soluciones similares en el mercado, como sistemas de análisis en tiempo real y herramientas de análisis de datos retail, pero nuestro enfoque en el análisis post-procesado y la personalización según las necesidades de cada tienda nos diferencia.
+
+**Exploramos tres casos similares, los cuales pueden ser posibles competencias:**
+
+SensorMatic-ShopperTrak: https://www.sensormatic.com/es_es/traffic-insights, ofrecen modelos para rastrear el trafico de clientes y el tiempo de permanencia en la tienda, pero no detallan el proceso que hacen con esos datos para estudios posteriores.
+image
+
+SalesLayer: https://www.saleslayer.com/es, ofrecen modelos de eye-tracking para tiendas virtuales, pero no para tiendas físicas o que no funcionen como eccomerse.\
+image
+
+LeewayHertz-Hotspot Zone: https://www.leewayhertz.com/hotspot-zone-detection/, ofrecen modelos de detección con computer vision para identificar zonas de calor donde las personas se hallan apoyado de alguna forma y evitar el contacto de ellas (enfocado en la prevención del contagio de covid), pero no tienen su enfoque en retail y comportamiento de clientes en las tiendas.
+
+### **Objetivos a Corto y Largo Plazo:**
+- **Corto Plazo:**Realizar un monitoreo del sistema en 5 tiendas durante los primeros seis meses para ajustar funcionalidades según el feedback de los usuarios. Mejorar continuamente la interfaz de usuario y optimizar los algoritmos de análisis para asegurar precisión y usabilidad, para poder implementar el sistema en al menos 10 tiendas en el primer año.
+
+- **Largo Plazo:** -Expandir el sistema a más regiones dentro del país en un plazo de dos años, llegando a al menos 50 tiendas adicionales. Adaptar el sistema para atender las diferencias en la distribución y comportamiento de clientes en distintas ubicaciones geográficas.
+                   -Incorporar capacidades de inteligencia artificial predictiva para anticipar tendencias de compra, identificar patrones de comportamiento emergentes y ayudar a los gerentes a prever cambios en la demanda de productos.
+
+
+## 2. **Descripción del Negocio**
+
+
+
+
 
 ## Plan de Marketing
 - **Objetivo de Marketing:** Aumentar la visibilidad del producto entre los dueños y gerentes de tiendas mediante campañas en redes sociales y presentaciones directas.
