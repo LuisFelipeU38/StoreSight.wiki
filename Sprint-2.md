@@ -41,38 +41,111 @@ image
 LeewayHertz-Hotspot Zone: https://www.leewayhertz.com/hotspot-zone-detection/, ofrecen modelos de detección con computer vision para identificar zonas de calor donde las personas se hallan apoyado de alguna forma y evitar el contacto de ellas (enfocado en la prevención del contagio de covid), pero no tienen su enfoque en retail y comportamiento de clientes en las tiendas.
 
 ### **Objetivos a Corto y Largo Plazo:**
-- **Corto Plazo:**Realizar un monitoreo del sistema en 5 tiendas durante los primeros seis meses para ajustar funcionalidades según el feedback de los usuarios. Mejorar continuamente la interfaz de usuario y optimizar los algoritmos de análisis para asegurar precisión y usabilidad, para poder implementar el sistema en al menos 10 tiendas en el primer año.
+- **Corto Plazo:** Realizar un monitoreo del sistema en 5 tiendas durante los primeros seis meses para ajustar funcionalidades según el feedback de los usuarios. Mejorar continuamente la interfaz de usuario y optimizar los algoritmos de análisis para asegurar precisión y usabilidad, para poder implementar el sistema en al menos 10 tiendas en el primer año.
 
-- **Largo Plazo:*** * -Expandir el sistema a más regiones dentro del país en un plazo de dos años, llegando a al menos 50 tiendas adicionales. Adaptar el sistema para atender las diferencias en la distribución y comportamiento de clientes en distintas ubicaciones geográficas.
-                   -* Incorporar capacidades de inteligencia artificial predictiva para anticipar tendencias de compra, identificar patrones de comportamiento emergentes y ayudar a los gerentes a prever cambios en la demanda de productos.
+- **Largo Plazo:**  
+    - Expandir el sistema a más regiones dentro del país en un plazo de dos años, llegando a al menos 50 tiendas adicionales. Adaptar el sistema para atender las diferencias en la distribución y comportamiento de clientes en distintas ubicaciones geográficas.
+    - Incorporar capacidades de inteligencia artificial predictiva para anticipar tendencias de compra, identificar patrones de comportamiento emergentes y ayudar a los gerentes a prever cambios en la demanda de productos.
 
 
 ## 2. **Descripción del Negocio**
 
+### **Historia y Antecedentes:**
+El negocio fue fundado en 2024 con la misión de ayudar a las tiendas y supermercados a optimizar la distribución de sus productos mediante el uso de tecnologías avanzadas de visión por computadora. Observamos una creciente necesidad de herramientas que ayuden a las tiendas físicas a competir con las estrategias de optimización de tiendas virtuales, y por ello decidimos aprovechar la infraestructura existente (cámaras de seguridad) para ofrecer información valiosa sobre el comportamiento de los clientes.
+
+### **Misión y Visión:**
+- **Misión:** Ayudar a las tiendas a mejorar la eficiencia operativa, incrementar las ventas y enriquecer la experiencia del cliente a través del análisis de patrones de comportamiento de los clientes dentro de la tienda.
+- **Visión:** Buscamos convertirnos en los líderes del mercado de soluciones de análisis de tráfico para el sector retail.
+
+### **Valores:**
+
+- **Innovación:** Nos comprometemos a utilizar la tecnología más avanzada disponible para resolver problemas del mundo real en el comercio minorista.
+- **Orientación al Cliente:** Creemos en el desarrollo de soluciones centradas en las necesidades del cliente, diseñadas para facilitar su trabajo y ayudar a lograr sus objetivos comerciales.
+- **Precisión y Confiabilidad:** La calidad de nuestros análisis y reportes es esencial para nosotros. Garantizamos la precisión de nuestros datos y proporcionamos recomendaciones fundamentadas en análisis confiables.
+
+## 3. **Análisis del Mercado**
+### **Investigación de Mercado:**
+El mercado de sistemas de análisis de tráfico de clientes se encuentra en crecimiento, impulsado por la necesidad de los comercios pequeños y medianos de optimizar la distribución de sus productos y mejorar la experiencia del cliente en tienda. Las tecnologías relacionadas con el análisis de tráfico generan un impacto positivo en el comercio minorista al proporcionar datos que antes no estaban disponibles o que eran difíciles de analizar. Este crecimiento se debe en gran parte a la adopción de más tecnologías para entender el comportamiento del cliente, con un enfoque particular en optimizar tanto el layout de las tiendas como las promociones para mejorar los ingresos y la experiencia general del cliente.
+Las cadenas de supermercados y minoristas están adoptando estas tecnologías para mantener su competitividad en un mercado cada vez más digitalizado. En este contexto, la visión por computadora y el análisis del tráfico de clientes se está convirtiendo en una herramienta crítica para los negocios físicos que desean competir con el comercio electrónico.
+
+### **Segmentación del Mercado:**
+
+El mercado objetivo se segmenta principalmente en dos tipos de clientes:
+1.	**Supermercados y tiendas minoristas:** Son aquellos que buscan optimizar el espacio de ventas y mejorar su rentabilidad mediante la utilización de datos avanzados. Estas tiendas ya cuentan con una infraestructura de cámaras de seguridad, lo cual facilita la implementación de la solución sin requerir inversiones adicionales en hardware.
+2.	**Pequeños comercios con un enfoque en eficiencia:** Aunque las pequeñas tiendas no son un segmento tan grande, aquellos comercios que desean mejorar su organización de productos, identificar las preferencias de los clientes y aumentar las ventas también constituyen un mercado potencial. En este segmento, podrían presentarse más barreras de entrada, por lo que es crucial establecer planes de acceso más flexibles y económicos.
+
+### **Clientes Objetivo:**
+Nuestros clientes objetivos principales son:
+* **Gerentes de Supermercados y Tiendas Minoristas:** Necesitan soluciones que los ayuden a entender el comportamiento de los clientes dentro de la tienda y así optimizar la distribución de productos.
+* **Equipos de Marketing:** Utilizarán los reportes y mapas de calor para identificar los productos con mayor interés y las áreas que necesitan incentivos promocionales. Estos datos serán esenciales para planificar campañas y promociones de manera efectiva.
+* **Propietarios de Pequeñas Tiendas:** Interesados en mejorar la ubicación de productos, aumentar la rotación y mejorar la satisfacción del cliente al garantizar que los productos más buscados estén fácilmente accesibles.
+
+### **Análisis de Competencia:**
+En el mercado del análisis de tráfico de clientes hay competencia que presenta diversas alternativas tecnológicas. Sin embargo, nuestra solución se diferencia por su enfoque en el análisis post-procesado de los videos de seguridad preexistentes, que minimiza el costo de adopción para los usuarios al no requerir equipamiento adicional ni cambios significativos en su infraestructura.
+Competidores Principales:
+1. **SensorMatic-ShopperTrak**
+     - **Enfoque:** Análisis del tráfico y tiempo de permanencia.
+     - **Limitación:** Aunque ofrecen datos de tráfico, no detallan el proceso de cómo estos datos se convierten en insights para la optimización del layout de la tienda. Esto limita la aplicabilidad para el análisis profundo del comportamiento de los clientes y la toma de decisiones basadas en datos.
+2. **SalesLayer**
+     - **Enfoque:** Modelos de eye-tracking para tiendas virtuales.
+     - **Limitación:** Su enfoque está en el comercio electrónico, no en tiendas físicas, lo que los hace menos relevantes para el análisis en entornos presenciales. No ofrecen capacidades que permitan analizar el comportamiento dentro de tiendas físicas.
+3. **LeewayHertz-Hotspot Zone**
+   - **Limitación:** Su enfoque no está en retail ni en el análisis de comportamiento de clientes en tiendas físicas.
+
+## 4. **Producto o Servicio**
+### **Descripción del Producto/Servicio:**
+El producto principal de este negocio es un software de análisis de tráfico de clientes, basado en tecnología de visión por computadora. Este software utiliza los videos capturados por las cámaras de seguridad preexistentes de las tiendas para generar reportes detallados sobre cómo se mueven los clientes dentro de la tienda. Los reportes incluyen mapas de calor que identifican las áreas más frecuentadas, y gráficos que detallan los productos más populares y los patrones de comportamiento de los consumidores.
+Este sistema se orienta a los gerentes de tiendas y supermercados que desean optimizar la distribución de productos, comprender mejor el comportamiento de sus clientes y mejorar la eficiencia de sus operaciones. La solución ofrece la capacidad de analizar datos históricos de manera detallada, lo que permite realizar ajustes informados en el diseño de la tienda para maximizar la experiencia del cliente y aumentar las ventas.
+
+### **Propuesta de Valor:**
+La propuesta de valor del software radica en proporcionar a las tiendas herramientas para convertir datos en decisiones accionables, que permitan optimizar la distribución de productos y mejorar la experiencia de compra del cliente.
+* Accesibilidad y Flexibilidad: El software se basa en la carga de videos preexistentes, lo que permite a las tiendas analizar los datos sin la necesidad de infraestructura adicional. Al utilizar las cámaras de seguridad existentes, se eliminan costos adicionales de hardware.
+* Mejoras Estratégicas de Productos y Espacios: Con las recomendaciones del software, los gerentes de tienda podrán mejorar la disposición de productos y diseño del espacio, maximizando tanto la venta de productos clave como la experiencia del cliente.
+* Personalización: A diferencia de otras soluciones, nuestro enfoque personalizado permite a cada tienda establecer sus propios objetivos y configurar los parámetros de análisis, haciendo que la herramienta sea altamente adaptable a las necesidades individuales de cada tienda.
+
+### **Ciclo de Vida del Producto:**
+El ciclo de vida del producto está planificado para evolucionar junto con las necesidades de los usuarios y el mercado.
+Inicialmente, el producto estará disponible para un número limitado de clientes con el objetivo de recoger retroalimentación inicial. Los gerentes de tienda podrán probar el software y proporcionar sugerencias para mejoras. Basándonos en la retroalimentación de los usuarios iniciales, se realizarán mejoras constantes del software. Esto incluye agregar nuevas funcionalidades como la comparación de reportes históricos y el análisis de patrones de tráfico en temporadas específicas. Finalmente de manera periodica, se lanzarán nuevas versiones que incluirán nuevas funcionalidades y mejoras en la experiencia de usuario. Algunas actualizaciones podrían incluir integración con plataformas de venta, mejoras en la interfaz de usuario y análisis de comportamiento predictivo.
+El ciclo de vida está orientado a mantener el software relevante, útil y eficiente para los clientes en todas las etapas del producto. Esto asegura que las tiendas puedan evolucionar y adaptarse continuamente a los cambios en el comportamiento del consumidor y en las tendencias del mercado.
+
+## 5. **Estrategia de Marketing y Ventas**
 
 
-
-
-## Plan de Marketing
+### **Plan de Marketing:**
 - **Objetivo de Marketing:** Aumentar la visibilidad del producto entre los dueños y gerentes de tiendas mediante campañas en redes sociales y presentaciones directas.
 - **Estrategia de Contenido:** Crear contenido educativo sobre la importancia del análisis de tráfico de clientes, distribuyendo blogs, videos y casos de estudio.
 - **Publicidad en Redes Sociales:** Usar plataformas como Facebook e Instagram para promocionar el producto mediante anuncios dirigidos.
 - **Email Marketing:** Enviar newsletters a potenciales clientes con actualizaciones del producto y testimonios de usuarios.
 
-## Ventas y Distribución
-- **Canales de Venta:** Ventas directas a través del sitio web, así como mediante un equipo de ventas que realizará presentaciones en tiendas.
-- **Distribución:** Los servicios se ofrecerán online, permitiendo a los clientes cargar videos y recibir análisis a través de una plataforma web.
 
-## Estrategia de Precios
-- **Modelo de Suscripción:** Ofrecer un plan mensual con diferentes niveles según el volumen de análisis requerido (básico, intermedio y premium).
-- **Precios Introductorios:** Descuentos para nuevos clientes durante los primeros tres meses para fomentar la prueba del servicio.
+### **Ventas y Distribución:**
+- **Canales de Venta:**
+     - **Ventas Directas Online:** Utilizaremos una plataforma web donde los clientes podrán registrarse y adquirir el servicio de manera directa. La página incluirá testimonios, demostraciones del producto y una interfaz intuitiva que facilite la conversión.
+     - **Equipo Comercial:** Establecer un equipo de ventas que realice contacto directo con tiendas y supermercados. Este equipo hará visitas programadas a las tiendas para mostrar la herramienta y explicar los beneficios de implementar la solución.
+- **Distribución:**
+     - **Plataforma web:** El software estará disponible a través de una suscripción mensual. Toda la operación será en línea, permitiendo que los usuarios carguen los videos y reciban los reportes de análisis desde cualquier lugar y en cualquier momento.
 
-# Finanzas
+### **Estrategia de Precios:**
+- **Modelo de Suscripción:** 
+Diseñar diferentes planes según el tamaño y necesidades de cada tienda:
+   - Plan Básico: Para pequeñas tiendas, incluye hasta 10 videos analizados al mes con mapas de calor básicos y reportes mensuales. Precio accesible para fomentar la entrada de nuevos clientes.
+   - Plan Intermedio: Para medianas empresas, incluye hasta 40 videos analizados al mes, reportes detallados, soporte prioritario y recomendaciones personalizadas. Este plan tiene un enfoque en optimización estratégica y crecimiento. 
+   - Plan Premium: Para cadenas y grandes tiendas, sin límite de videos y acceso a todas las funcionalidades avanzadas, incluidos análisis comparativos y reportes en tiempo real.
 
-## Proyecciones Financieras
-- Estimación de ingresos y gastos para el primer año de operaciones con un crecimiento esperado del 20% mensual tras la captación inicial de clientes.
+- **Precios Introductorios:**
+Diseñar un periodo de prueba de 14 días donde el cliente puede probar todas las funcionalidades sin compromiso. Esto eliminará el riesgo para nuevos usuarios y les permitirá ver el valor del producto antes de suscribirse También se pueden aplicar un 20% de descuento durante los primeros tres meses de suscripción para nuevos clientes. Esto ayudará a generar un incentivo económico y acelerar la adopción del producto.
 
-## Presupuesto Pre-operación
+- **Ofertas Especiales por Temporada:**
+En épocas clave de ventas, como las campañas de Navidad, Back to School y Black Friday, ofrecer promociones que incentiven a las tiendas a analizar y optimizar su disposición para maximizar las ventas durante estos períodos.
+
+## 6. **Finanzas**
+
+
+### **Proyecciones Financieras:**
+Estimación de ingresos y gastos para el primer año de operaciones con un crecimiento esperado del 20% mensual tras la captación inicial de clientes.
+
+
+#### Presupuesto Pre-operación
 
 | RUBROS                                       | FUENTES                          | TOTAL |
 |----------------------------------------------|----------------------------------|-------|
@@ -89,9 +162,9 @@ LeewayHertz-Hotspot Zone: https://www.leewayhertz.com/hotspot-zone-detection/, o
 | VIAJES                                       | 1.000                             |       |
 | **TOTAL**                                    |                                  | 17.500|
 
-## Presupuesto de la Operación
+#### Presupuesto de la Operación
 
-### Costos Fijos:
+#### Costos Fijos:
 
 | Rubro                          | Valor mensual |
 |--------------------------------|---------------|
@@ -101,23 +174,23 @@ LeewayHertz-Hotspot Zone: https://www.leewayhertz.com/hotspot-zone-detection/, o
 | Suscripciones de software para análisis | 400       |
 | **Total Costos Fijos**        | **3.700**     |
 
-### Costos Variables:
+#### Costos Variables:
 
 | Rubro                          | Valor por unidad |
 |--------------------------------|------------------|
 | Análisis de video (por video) | 15               |
 | Soporte técnico (por cliente)  | 10               |
 
-# Primer Año de Operación
+#### Primer Año de Operación
 
-## Producto o Servicio
+#### Producto o Servicio
 **Análisis del tráfico de clientes:** Ofrecemos un servicio integral que incluye:
 - Análisis del tráfico de clientes.
 - Identificación de productos favoritos.
 - Localización de lugares más frecuentados por los clientes.
 - Informe detallado sobre los productos más vendidos y los lugares con mayor afluencia de clientes.
 
-## Valor por Unidad o Cliente
+#### Valor por Unidad o Cliente
 $100 por análisis.
 
 ### Proyección en el Primer Año de Operación:
@@ -137,17 +210,19 @@ $100 por análisis.
 | 11  | 60                          | $6.000   | $2.300  | $3.700    |
 | 12  | 70                          | $7.000   | $2.500  | $4.500    |
 
-## Balance y Punto de Equilibrio
+#### Balance y Punto de Equilibrio
 - Calcular y graficar el punto de equilibrio cuando los ingresos igualen a los egresos.
 
-## Necesidades de Financiamiento
-- Recursos para cubrir los costos de inicio y operativos, posibles fuentes incluyen:
-  - Créditos bancarios.
-  - Aportes de socios.
-  - Venta de un porcentaje de la compañía.
+### **Necesidades de Financiamiento:**
+- **Recursos a Financiar:**
+Hace falta capital para cubrir los costos de inicio y operativos durante los primeros meses, también hay que contemplar los gastos de marketing inicial y mejora continua del software, por último, revisar una expansión del equipo de desarrollo para escalar la plataforma.
+- **Fuentes Potenciales:**
+   - Créditos Bancarios: Se podría optar por un crédito para cubrir la operación inicial.
+   - Aportes de Socios: Buscar inversores que deseen ser socios de la compañía.
+   - Venta de Participación de la Empresa: Vender un porcentaje de la empresa para captar inversión inicial.
 
 
-# Implementación
+## 7. **Implementación**
 
 ## Cronograma
 
