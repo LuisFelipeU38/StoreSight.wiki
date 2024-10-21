@@ -43,8 +43,8 @@ LeewayHertz-Hotspot Zone: https://www.leewayhertz.com/hotspot-zone-detection/, o
 ### **Objetivos a Corto y Largo Plazo:**
 - **Corto Plazo:**Realizar un monitoreo del sistema en 5 tiendas durante los primeros seis meses para ajustar funcionalidades según el feedback de los usuarios. Mejorar continuamente la interfaz de usuario y optimizar los algoritmos de análisis para asegurar precisión y usabilidad, para poder implementar el sistema en al menos 10 tiendas en el primer año.
 
-- **Largo Plazo:** -Expandir el sistema a más regiones dentro del país en un plazo de dos años, llegando a al menos 50 tiendas adicionales. Adaptar el sistema para atender las diferencias en la distribución y comportamiento de clientes en distintas ubicaciones geográficas.
-                   -Incorporar capacidades de inteligencia artificial predictiva para anticipar tendencias de compra, identificar patrones de comportamiento emergentes y ayudar a los gerentes a prever cambios en la demanda de productos.
+- **Largo Plazo:*** * -Expandir el sistema a más regiones dentro del país en un plazo de dos años, llegando a al menos 50 tiendas adicionales. Adaptar el sistema para atender las diferencias en la distribución y comportamiento de clientes en distintas ubicaciones geográficas.
+                   -* Incorporar capacidades de inteligencia artificial predictiva para anticipar tendencias de compra, identificar patrones de comportamiento emergentes y ayudar a los gerentes a prever cambios en la demanda de productos.
 
 
 ## 2. **Descripción del Negocio**
