@@ -343,7 +343,7 @@ Pre requisito: Haber creado un usuario, ir a Caso de Prueba 3
 - Caso de Prueba 1: En la pestaña de "Data" subir un archivo mp4 o avi. La prueba es exitosa si el sistema permite subir el archivo y no imprime ningun error.
 - Caso de Prueba 2: En la pestaña de "Data" subir un archivo diferente a mp4 o avi. La prueba es exitosa si el sistema no permite subir el archivo y muestra un mensaje de error.
 
-# **Checklist calidad del software**
+# **Calidad del software**
 ## 1. **Análisis estático de código**
 Nuevamente para el análisis estático del código elegimos Flake8 por su capacidad de detectar problemas comunes en Python y su enfoque en las convenciones PEP8. Nos permite identificar errores de estilo y posibles errores lógicos de forma rápida, lo que mejora la calidad y consistencia del código.
 
@@ -355,6 +355,15 @@ Para el formateo de código y corrección automática de errores estéticos evid
 - Ejecución de black luego de instalarlo en el entorno del proyecto:
 ![image](https://github.com/user-attachments/assets/b74be385-e4fa-4c1e-bad4-83dc4c2efa9d)
 ![image](https://github.com/user-attachments/assets/61464af9-4b06-41bf-b5d3-e652a2fbced5)
+
+## 2. **Objetivo en trabajo y a trabajar**
+Estamos trabajando en un proyecto para entrenar el modelo de detección de personas en imágenes extraídas de un video de una tienda. El video se divide en frames cada cierto tiempo, y cada imagen es etiquetada usando LabelImg para identificar todas las personas presentes. Ahora, queremos utilizar YOLOv5 para entrenar un modelo que pueda detectar personas automáticamente en nuevas imágenes de la tienda, y más adelante, analizar la interacción de las personas con diferentes sectores dentro de la tienda.
+
+- **Punto en el que estamos**: Ya hemos etiquetado las personas en las imágenes y generado archivos correspondientes, donde cada etiqueta representa una persona. Todos los archivos se pueden evidenciar en la rama prueba que no será integrada hasta que el proceso de entrenamiento este finalizado.
+![image](https://github.com/user-attachments/assets/c9e99ab4-d081-4c42-8a95-0fac89ae854e)
+-  Estamos en la fase previa a iniciar el entrenamiento del modelo utilizando el repositorio de YOLOv5.El siguiente paso es ejecutar el comando de entrenamiento de YOLOv5 con los datos configurados para comenzar a ajustar el modelo y, finalmente, poder detectar personas automáticamente en nuevas áreas de la tienda. 
+![Screenshot 2024-10-16 165902](https://github.com/user-attachments/assets/fe56b8a9-4dbc-4857-93e5-c13bfc68fd52)
+
 
 # Documento formal de acuerdos entre equipo y cliente
 
