@@ -311,6 +311,37 @@ Luego de identificarlos, se solucionaron y se hicieron los cambios para que el p
 * El segundo test simula la carga de un archivo que no es un video. En este caso, se verifica que el sistema devuelva un mensaje de error que indica que el formato del archivo no es válido y que se debe subir un archivo de video.
 ![image](https://github.com/user-attachments/assets/67aa16ea-40c2-49ac-8fd3-7f2162337734)
 
+# **Manual para pruebas funcionales**
+
+### **HU No.3 Visualización de Zonas de Calor**
+- Caso de Prueba 1: Subir un archivo de video con formato correcto (mp4 y avi), luego comprobar que el sistema exitosamente crea un mapa de calor.
+- Caso de Prueba 2: Subir un archivo de video en un formato diferente a mp4 o avi (un jpg por ejemplo), luego comprobar que el sistema da un mensaje de error por formato.
+- Caso de Prueba 3: Luego de haber subido un video en formato valido (mp4 y avi), comprobar que el sistema permite visualizar el video de mapa de calor generado.
+
+### **HU No.19 Interfaz Usuario Funcional (NF)**
+- Caso de Prueba 1: Se prueba el sistema para comprobar que desde que inicia sesión hasta que el video es generado se usan 3 o menos clicks, primero se dará clic en el apartado superior llamado "data", y luego se subirá el video al sistema.
+- Caso de Prueba 2: Comprobar que en cada pestaña del sistema no hayan botones duplicados (como dos "Data") o con nombres diferentes pero que compartan la misma función o redireccionamiento.  
+
+### **HU No.20 Implementación Login/Logout**
+Pre requisito: Haber creado un usuario, ir a Caso de Prueba 3
+
+- Caso de Prueba 1: Probar un Usuario y su contraseña asociada previamente en el sistema para comprobar si el login funciona. Si la prueba es exitosa se mostrará la pagina de inicio y un mensaje de autentificación exitosa en la parte superior de la pantalla.
+- Caso de Prueba 2: Probar un usuario y/o contraseña que no se encuentren en la base de datos del sistema, pueden utilizarse datos randomisados. La prueba será exitosa si el sistema muestra un mensaje de error diciendo que el usuario o la contraseña son inválidos. 
+- Caso de Prueba 3: Se intenta crear un usuario nuevo (para esta iteración no hay limite mínimo ni máximo para caracteres de usuario y contraseña). Resultado exitoso de prueba si el sistema da un mensaje de "usuario creado" y aparece un nuevo usuario en la base de datos.
+
+### **HU HU No.8 Rendimiento del sistema (NF)t**
+- Caso de Prueba 1: Una vez se haya seleccionado un video correcto (mp4 o avi) en la pestaña de "Data" se debe iniciar un cronometro al mismo tiempo que se le da clic al botón "upload". El caso de prueba será exitoso si el sistema devuelve el video procesado en menos de 3 minutos.
+
+### **HU No.13 Notificaciones de Procesamiento**
+- Caso de Prueba 1: Pasos previos, haber subido un video en formato valido (mp4 o avi). Para que el caso de prueba sea exitoso, debe verse en alguna parte de la pantalla un mensaje que diga "el video ha sido subido y procesado exitosamente"
+
+### **HU No.2 Validación de video**
+- Caso de Prueba 1: Para este caso se debe subir un archivo con formato no compatible (diferente a mp4 y avi, un ejemplo es jpg). El caso de prueba es exitoso si el sistema envía un mensaje de error notificando que el archivo tiene un formato invalido.
+- Caso de Prueba 2: Para este caso se debe subir un archivo con formato compatible (mp4 o avi). El caso de prueba ex exitoso si el sistema permite ver el video procesado que se genera luego de subir el archivo.
+
+### **HU No.1 Subir video**
+- Caso de Prueba 1: En la pestaña de "Data" subir un archivo mp4 o avi. La prueba es exitosa si el sistema permite subir el archivo y no imprime ningun error.
+- Caso de Prueba 2: En la pestaña de "Data" subir un archivo diferente a mp4 o avi. La prueba es exitosa si el sistema no permite subir el archivo y muestra un mensaje de error.
 
 # Documento formal de acuerdos entre equipo y cliente
 
