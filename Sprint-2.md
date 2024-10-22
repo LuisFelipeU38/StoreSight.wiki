@@ -384,6 +384,6 @@ Asesoria Con el Profesor Wilmer:
 ![image](https://github.com/user-attachments/assets/2398d6d9-5713-43e4-859c-4270a69c4495)
 
 ### Reuniones del equipo:
-![Reunion1](https://github.com/user-attachments/assets/85925851-06ec-4126-a1eb-9f5c25ec1083)
+![image](https://github.com/user-attachments/assets/292d6431-320b-4e27-8fdc-458eeab06235)
 ![image](https://github.com/user-attachments/assets/635aa94a-479d-40f8-a073-fe90590dd088)
 
