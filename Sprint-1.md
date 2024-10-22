@@ -165,7 +165,12 @@ Se han definido y asociado 3 casos de prueba funcionales para esta historia de u
 - Caso de Prueba 2: Validación de mensajes de error cuando el archivo subido no es compatible.
 - Caso de Prueba 3: Visualización de video de forma correcta desde la interfaz.
 
-### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
+### **Ítem 2: Instrucciones para las pruebas funcionales:**
+- Caso de Prueba 1: Subir un archivo de video con formato correcto (mp4 y avi), luego comprobar que el sistema exitosamente crea un mapa de calor.
+- Caso de Prueba 2: Subir un archivo de video en un formato diferente a mp4 o avi (un jpg por ejemplo), luego comprobar que el sistema da un mensaje de error por formato.
+- Caso de Prueba 3: Luego de haber subido un video en formato valido (mp4 y avi), comprobar que el sistema permite visualizar el video de mapa de calor generado.
+
+### **Ítem 3: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
 Se hicieron las respectivas pruebas para cada caso.
 
 **Evidencia de Ejecución:**
@@ -184,7 +189,7 @@ Se hicieron las respectivas pruebas para cada caso.
 **Reporte de errores:**
 **No se presentaron errores en los casos de prueba.**
 
-### **Ítem 3: Escenarios Diferentes para Cada Caso de Prueba**
+### **Ítem 4: Escenarios Diferentes para Cada Caso de Prueba**
 Para cada caso de prueba se cuentan con distintos escenarios.
 
 **Caso de Prueba 1: Generación del Mapa de Calor.**
@@ -199,7 +204,7 @@ Para cada caso de prueba se cuentan con distintos escenarios.
 **Caso de Prueba 3: Ver video desde interfaz.**
 - Escenario 1: Video procesado con éxito redirige a la interfaz de visualización, permite reproducir el archivo en la interfaz.
 
-### **Ítem 4: Conexión Lógica entre Historia de Usuario, Caso de Prueba y Reporte de Error**
+### **Ítem 5: Conexión Lógica entre Historia de Usuario, Caso de Prueba y Reporte de Error**
 
 - Historia de Usuario (HU-03): Necesidad del encargado de visualizar las áreas más y menos frecuentadas en la tienda.
 - Casos de Prueba: Diseñados para asegurar que el sistema genera, muestra y actualiza el mapa de calor adecuadamente y que maneja errores relacionados con formatos de video y dispositivos.
