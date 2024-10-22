@@ -224,7 +224,7 @@ Hace falta capital para cubrir los costos de inicio y operativos durante los pri
 
 ## 7. **Implementación**
 
-## Cronograma
+### **Cronograma**
 
 | **Tarea**                                           | **Descripción**                                        | **Duración Estimada** | **Estado**  |
 |-----------------------------------------------------|-------------------------------------------------------|-----------------------|-------------|
@@ -247,13 +247,13 @@ Hace falta capital para cubrir los costos de inicio y operativos durante los pri
 | **Escalabilidad del Sistema**                        | Asegurar que el sistema pueda escalar según la demanda.            | 2 semanas             | Pendiente   |
 | **Disponibilidad del Sistema**                       | Establecer protocolos para garantizar la disponibilidad del sistema. | 2 semanas             | Pendiente   |
 
-## Hitos Clave
-- **Finalización de la Gestión de Usuarios**: Asegurarse de que los usuarios puedan registrarse y gestionar sus perfiles.
-- **Lanzamiento de la Interfaz de Usuario**: Completar el diseño y lanzamiento de la interfaz amigable.
-- **Entrega de Reportes**: Implementación de la generación y exportación de reportes para los usuarios.
-- **Sistema Escalable y Seguro**: Garantizar que el sistema sea escalable y cuente con medidas de seguridad adecuadas.
+### **Hitos Clave**
+- **Finalización de la Gestión de Usuarios**: Completar el desarrollo de la funcionalidad para gestionar usuarios, incluyendo registro, edición y eliminación de perfiles.
+- **Lanzamiento de la Interfaz de Usuario**: Completar el diseño de una interfaz intuitiva que facilite el uso del sistema.
+- **Entrega de Reportes**: Implementación de la generación y exportación de reportes de análisis para que los usuarios puedan visualizar y compartir la información.
+- **Sistema Escalable y Seguro**: Garantizar que el sistema esté preparado para escalar a medida que se integren más tiendas y que cumpla con ciertos estándares de seguridad para proteger los datos sensibles.
 
-## Recursos Necesarios
+### **Recursos Necesarios**
 - **Equipo de Desarrollo**: Desarrolladores para implementar las funcionalidades.
 - **Herramientas de Desarrollo**: Software y herramientas necesarias para la implementación.
 - **Infraestructura de Servidores**: Servidores para alojar el sistema y asegurar su disponibilidad.
