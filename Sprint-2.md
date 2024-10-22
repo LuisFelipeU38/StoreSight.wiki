@@ -379,7 +379,7 @@ Cualquier modificación a este acuerdo debe ser aprobada por ambas partes y anex
 
 
 
-### Evidencias de Reuniones:
+# Evidencias de Reuniones:
 Asesoria Con el Profesor Wilmer:
 ![image](https://github.com/user-attachments/assets/2398d6d9-5713-43e4-859c-4270a69c4495)
 
