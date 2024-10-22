@@ -260,10 +260,54 @@ Hace falta capital para cubrir los costos de inicio y operativos durante los pri
 
 # **Pruebas Automaticas**
 Cada historia completada cuenta con dos pruebas automaticas, una donde se verifica el "happy path" o flujo ideal y la otra donde comprueba casos excepcionales
+
+Durante la creación de las pruebas se identificaron ciertos errores cuando se verificaban casos excepciones o distintos al "happy path" 
+![Testing](https://github.com/user-attachments/assets/2c890e5c-dd71-405b-8f22-dcbc5350dfce)
+Luego de identificarlos, se solucionaron y se hicieron los cambios para que el programa manejara adecuadamente cuando el flujo no era ideal
+
+## Pruebas de cada historia: 
+
 ### Login/Logout:
+* El primer test comprueba el caso ideal donde el usuario se logea con credenciales validas, comprueba si devuelve correctamente el mensaje de aceptación para posteriormente realizar la accion de logout y comprobar que se haga de manera correcta
+* El segundo test comprueba el caso excepcional donde el usuario intenta logearse con credenciales no existentes o invalidas, se verifica que el sistema proporcione el mensaje adecuado para manejar el error
 ![image](https://github.com/user-attachments/assets/953e29bb-82bd-4eb8-a892-88f1c3208191)
 
- 
+### Interfaz Usuario Funcional (NF):
+* El primer test comprueba el caso ideal donde el usuario accede a la página principal. Verifica si la página responde correctamente comprobando que el código de estado devuelto sea 200 (OK).
+* El segundo test comprueba el caso excepcional donde el usuario intenta acceder a una página que no existe. Se verifica que el sistema maneje este error adecuadamente devolviendo un código de estado 404 (No encontrado).
+![image](https://github.com/user-attachments/assets/07827e72-63a9-4d3b-9db5-616ecc50fe74)
+
+### Notificaciones de Procesamiento:
+* El primer test verifica que, tras el login exitoso y la subida correcta de un archivo de video, se muestre una notificación de éxito. Esta notificación confirma que el video ha sido subido y procesado correctamente, lo cual es indicado por el mensaje "The video has been uploaded and processed successfully".
+* El segundo test comprueba un caso excepcional en el que se intenta subir un archivo que no es un video. En este caso, el sistema debe mostrar una notificación de error con el mensaje "Invalid file format. Please upload a video file.", indicando que el formato no es válido y no se puede procesar.
+![image](https://github.com/user-attachments/assets/d2607aaf-b86c-415d-997f-271938a791fc)
+
+### Rendimiento del Sistema NF:
+* El primer test evalúa el escenario ideal donde el usuario inicia sesión correctamente. Luego se verifica si el sistema responde rápidamente al intentar acceder a la sección de análisis, asegurándose de que se muestre el gráfico y que la respuesta llegue en menos de 2 segundos.
+* El segundo test simula un caso donde el usuario también inicia sesión, pero no se establece el gráfico en la sesión, lo que genera un error. Aquí se comprueba que el sistema redirija al usuario a la página principal y que la respuesta siga siendo rápida, en menos de 2 segundos.
+
+![image](https://github.com/user-attachments/assets/791a68d6-bad5-45ac-b9ad-e3781f728d6d)
+
+### Visualización de Zonas de Calor
+
+* El primer test evalúa el caso ideal donde el usuario inicia sesión correctamente. Luego se simula la inclusión de un gráfico de dispersión en la sesión. Al acceder a la sección de análisis, se verifica que el gráfico se muestre correctamente en la página, asegurando que el contenido correspondiente esté presente.
+
+* El segundo test verifica el comportamiento del sistema cuando un usuario accede a la sección de análisis sin un gráfico de dispersión en la sesión. Aunque el sistema responde con éxito, el test comprueba que el gráfico no esté presente en la respuesta, asegurando que se manejen correctamente los casos sin datos disponibles.
+![image](https://github.com/user-attachments/assets/5585b488-b65a-4832-ab67-da6e7b0494f5)
+
+### Validación de video:
+* El primer test verifica el caso ideal donde un usuario, tras iniciar sesión correctamente, puede subir un video válido. Al completar la acción, se asegura de que el sistema muestre un mensaje de éxito, confirmando que el video ha sido subido y procesado correctamente.
+* El segundo test comprueba un caso excepcional en el que el usuario intenta subir un archivo que no es un video. En este escenario, se verifica que el sistema responda con un mensaje de error indicando que el formato del archivo no es válido y que no se puede procesar.
+![image](https://github.com/user-attachments/assets/0163af1d-da11-4e8c-aa96-cf2995096de3)
+
+### Subir video:
+* El primer test simula la carga de un archivo de video válido. Se espera que, al subir el video, el sistema responda con una redirección, lo que indica que la acción fue exitosa y se está llevando a cabo el procesamiento del video.
+* El segundo test simula la carga de un archivo que no es un video. En este caso, se verifica que el sistema devuelva un mensaje de error que indica que el formato del archivo no es válido y que se debe subir un archivo de video.
+![image](https://github.com/user-attachments/assets/67aa16ea-40c2-49ac-8fd3-7f2162337734)
+
+
+
+
 
 
 
