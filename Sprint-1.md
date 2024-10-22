@@ -218,7 +218,12 @@ Se han definido y asociado 2 casos de prueba funcionales para esta historia de u
 - Caso de Prueba 1: Verificación de que el usuario pueda acceder a la funcionalidad Core en menos de 3 clicks.
 - Caso de Prueba 2: Verificación de que en cada pestaña no haya botones reiterativos que hagan lo mismo y puedan generar confusión.
 
-### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
+### **Ítem 2: Instrucciones para las pruebas funcionales:**
+
+- Caso de Prueba 1: Se prueba el sistema para comprobar que desde que inicia sesión hasta que el video es generado se usan 3 o menos clicks, primero se dará clic en el apartado superior llamado "data", y luego se subirá el video al sistema.
+- Caso de Prueba 2: Comprobar que en cada pestaña del sistema no hayan botones duplicados (como dos "Data") o con nombres diferentes pero que compartan la misma función o redireccionamiento.  
+
+### **Ítem 3: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
 Se hicieron las respectivas pruebas para cada caso.
 
 **Evidencia de Ejecución:**
@@ -239,7 +244,7 @@ Se hicieron las respectivas pruebas para cada caso.
 **No se presentaron errores en los casos de prueba.**
 
 
-### **Ítem 3: Conexión Lógica entre Historia de Usuario y Caso de Prueba**
+### **Ítem 4: Conexión Lógica entre Historia de Usuario y Caso de Prueba**
 
 - Historia de Usuario (HU-19): Necesidad del encargado de visualizar las funcionalidades del sistema.
 - Casos de Prueba: Diseñados para asegurar que el sistema sea cómodo y sencillo de usar para el usuario.
@@ -253,7 +258,14 @@ Se han definido y asociado 3 casos de prueba funcionales para esta historia de u
 - Caso de Prueba 2: Validación de mensajes de error cuando los datos de acceso son incorrectos.
 - Caso de Prueba 3: Verificación de la correcta creación de usuarios nuevos.
 
-### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
+### **Ítem 2: Instrucciones para las pruebas funcionales:**
+Pre requisito: Haber creado un usuario, ir a Caso de Prueba 3
+
+- Caso de Prueba 1: Probar un Usuario y su contraseña asociada previamente en el sistema para comprobar si el login funciona. Si la prueba es exitosa se mostrará la pagina de inicio y un mensaje de autentificación exitosa en la parte superior de la pantalla.
+- Caso de Prueba 2: Probar un usuario y/o contraseña que no se encuentren en la base de datos del sistema, pueden utilizarse datos randomisados. La prueba será exitosa si el sistema muestra un mensaje de error diciendo que el usuario o la contraseña son inválidos. 
+- Caso de Prueba 3: Se intenta crear un usuario nuevo (para esta iteración no hay limite mínimo ni máximo para caracteres de usuario y contraseña). Resultado exitoso de prueba si el sistema da un mensaje de "usuario creado" y aparece un nuevo usuario en la base de datos.
+
+### **Ítem 3: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
 Se hicieron las respectivas pruebas para cada caso.
 
 **Evidencia de Ejecución:**
@@ -275,7 +287,7 @@ Se hicieron las respectivas pruebas para cada caso.
 **Reporte de errores:**
 **No se presentaron errores en los casos de prueba.**
 
-### **Ítem 3: Conexión Lógica entre Historia de Usuario y Caso de Prueba.
+### **Ítem 4: Conexión Lógica entre Historia de Usuario y Caso de Prueba.
 
 - Historia de Usuario (HU-20): Necesidad del usuario para iniciar sesión y tener un registro de sus interacciones pasadas con el sistema.
 - Casos de Prueba: Diseñados para asegurar que el sistema permite crear y acceder a cuentas, con el debido señalamiento si el cliente tiene un error de digitación o no ha creado su cuenta.
