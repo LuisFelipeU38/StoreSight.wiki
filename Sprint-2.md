@@ -312,7 +312,7 @@ Luego de identificarlos, se solucionaron y se hicieron los cambios para que el p
 ![image](https://github.com/user-attachments/assets/67aa16ea-40c2-49ac-8fd3-7f2162337734)
 
 
-# Acuerdo de Colaboración - Proyecto StoreSight
+# Documento formal de acuerdos entre equipo y cliente
 
 ## Introducción
 
