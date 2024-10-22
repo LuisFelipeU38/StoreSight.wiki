@@ -343,6 +343,19 @@ Pre requisito: Haber creado un usuario, ir a Caso de Prueba 3
 - Caso de Prueba 1: En la pestaña de "Data" subir un archivo mp4 o avi. La prueba es exitosa si el sistema permite subir el archivo y no imprime ningun error.
 - Caso de Prueba 2: En la pestaña de "Data" subir un archivo diferente a mp4 o avi. La prueba es exitosa si el sistema no permite subir el archivo y muestra un mensaje de error.
 
+# **Checklist calidad del software**
+## 1. **Análisis estático de código**
+Nuevamente para el análisis estático del código elegimos Flake8 por su capacidad de detectar problemas comunes en Python y su enfoque en las convenciones PEP8. Nos permite identificar errores de estilo y posibles errores lógicos de forma rápida, lo que mejora la calidad y consistencia del código.
+
+- Configuración recomendada por la comunidad evidenciada en el archivo setup.cfg en la raíz del proyecto ejecución de la herramienta con los siguientes resultados en el archivo app.py (script proyecto principal) y tests (directorio donde se almacenan los scripts de pruebas:
+![image](https://github.com/user-attachments/assets/f743e160-d4e6-476c-94f3-c0a5a040ecc4)
+
+Para el formateo de código y corrección automática de errores estéticos evidenciados se hace uso de Black, este es un formateador de código que sobrescribe los archivos y garantiza que todo el código siga el mismo estilo.
+
+- Ejecución de black luego de instalarlo en el entorno del proyecto:
+![image](https://github.com/user-attachments/assets/b74be385-e4fa-4c1e-bad4-83dc4c2efa9d)
+![image](https://github.com/user-attachments/assets/61464af9-4b06-41bf-b5d3-e652a2fbced5)
+
 # Documento formal de acuerdos entre equipo y cliente
 
 ## Introducción
