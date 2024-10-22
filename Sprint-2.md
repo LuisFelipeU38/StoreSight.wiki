@@ -312,6 +312,69 @@ Luego de identificarlos, se solucionaron y se hicieron los cambios para que el p
 ![image](https://github.com/user-attachments/assets/67aa16ea-40c2-49ac-8fd3-7f2162337734)
 
 
+# Acuerdo de Colaboración - Proyecto StoreSight
+
+## Introducción
+
+Este documento establece los acuerdos de colaboración entre el equipo de desarrollo y el cliente para el proyecto StoreSight. Su objetivo es garantizar que el proceso sea fluido, promoviendo una colaboración efectiva entre ambas partes para alcanzar un excelente resultado final.
+
+## 1. Compromisos del Equipo de Desarrollo
+
+El equipo de desarrollo se compromete a:
+
+- **Desarrollo del Software**: Entregar el sistema con las funcionalidades acordadas, incluyendo la carga y procesamiento de videos, generación de mapas de calor y reportes sobre la información recopilada.
+- **Calidad y Pruebas**: Realizar pruebas exhaustivas para asegurar que el software cumpla con los estándares de calidad acordados y que funcione según las expectativas del cliente.
+- **Transparencia y Comunicación**: Mantener una comunicación continua con el cliente respecto al estado del proyecto, informando avances, hitos y cualquier posible retraso o incidencia relevante.
+- **Atención a Requerimientos**: Implementar los cambios solicitados por el cliente, siempre que se encuentren dentro del alcance del proyecto, o negociar cualquier modificación adicional que se requiera.
+
+## 2. Compromisos del Cliente
+
+El cliente se compromete a:
+
+- **Participación Activa**: Colaborar activamente proporcionando la información y retroalimentación necesaria dentro de los plazos acordados.
+- **Definición de Requisitos**: Definir claramente los requisitos y expectativas del proyecto, y participar en sesiones para validar los entregables según los tiempos establecidos.
+- **Disponibilidad de Recursos**: Proporcionar acceso a los recursos necesarios, tales como información, sistemas o tutoriales de nuevas tecnologías, para facilitar el trabajo del equipo de desarrollo.
+- **Evaluación y Retroalimentación**: Revisar los entregables de manera oportuna y proporcionar retroalimentación constructiva para mejorar el producto de acuerdo con los objetivos del proyecto.
+- **Asistencia a Reuniones**: Participar en reuniones de seguimiento y en otras sesiones necesarias para el avance del proyecto.
+
+## 3. Alcance del Proyecto
+
+El proyecto StoreSight incluirá las siguientes funcionalidades:
+
+- **Carga y Procesamiento de Videos**: Desarrollo de una herramienta para cargar y procesar videos, asegurando la compatibilidad con los formatos requeridos.
+- **Generación de Mapas de Calor**: Implementación de algoritmos para generar mapas de calor basados en los videos procesados, proporcionando información útil para el análisis de patrones.
+- **Reportes de Información**: Creación de reportes detallados sobre la información obtenida de los mapas de calor.
+- **Interfaz de Usuario**: Desarrollo de una interfaz de usuario intuitiva para visualizar los videos, los mapas de calor y los reportes generados.
+
+Quedan excluidas del alcance inicial:
+
+- **Análisis de videos en tiempo real**: Se tomó la decisión de no analizar videos en tiempo real debido a la complejidad que esto presenta; en su lugar, se utilizarán grabaciones preexistentes.
+- **Reconocimiento de objetos**: Durante el proceso de desarrollo, se tomó la decisión, con la aprobación del cliente, de cambiar el enfoque del reconocimiento de objetos populares en la tienda a la identificación de zonas populares.
+
+## 4. Resolución de Conflictos
+
+En caso de surgir algún conflicto durante el proyecto:
+
+- Se convocará una reunión con las partes involucradas y el Scrum Master para identificar el problema y buscar soluciones conjuntas.
+- Se priorizará llegar a un consenso que sea beneficioso tanto para el cliente como para el equipo de desarrollo, considerando los objetivos del proyecto y las limitaciones técnicas.
+
+## 5. Cronograma y Hitos del Proyecto
+
+- **Definición de Producto (Sprint 0)**: 14 de agosto, 2024
+- **MVP V1 (Sprint 1)**: 11 de septiembre, 2024
+- **MVP V2 (Sprint 2)**: 23 de octubre, 2024
+- **Producto Final (Sprint 3)**: 13 de noviembre, 2024
+
+## 6. Aprobación del Documento
+
+Para asegurar el compromiso y entendimiento de todas las responsabilidades y acuerdos, ambas partes deben aprobar y firmar este documento:
+
+- **Firma del Cliente**: ________________________________________
+- **Firma del Equipo de Desarrollo**: ________________________________________
+
+## 7. Anexos y Modificaciones
+
+Cualquier modificación a este acuerdo debe ser aprobada por ambas partes y anexada como complemento a este documento.
 
 
 
