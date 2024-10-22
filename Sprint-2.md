@@ -259,11 +259,17 @@ Hace falta capital para cubrir los costos de inicio y operativos durante los pri
 - **Infraestructura de Servidores**: Servidores para alojar el sistema y asegurar su disponibilidad.
 
 # **Pruebas Automaticas**
+## Ubicacion de las pruebas:
+![image](https://github.com/user-attachments/assets/696b9ff3-2341-4757-8090-bb60d4fae8fb)
+## 
+
 Cada historia completada cuenta con dos pruebas automaticas, una donde se verifica el "happy path" o flujo ideal y la otra donde comprueba casos excepcionales
 
 Durante la creación de las pruebas se identificaron ciertos errores cuando se verificaban casos excepciones o distintos al "happy path" 
 ![Testing](https://github.com/user-attachments/assets/2c890e5c-dd71-405b-8f22-dcbc5350dfce)
 Luego de identificarlos, se solucionaron y se hicieron los cambios para que el programa manejara adecuadamente cuando el flujo no era ideal
+![image](https://github.com/user-attachments/assets/a2be79f1-e431-4ada-a990-6b83b1218820)
+
 
 ## Pruebas de cada historia: 
 
