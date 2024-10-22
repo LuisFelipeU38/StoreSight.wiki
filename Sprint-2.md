@@ -258,4 +258,12 @@ Hace falta capital para cubrir los costos de inicio y operativos durante los pri
 - **Herramientas de Desarrollo**: Software y herramientas necesarias para la implementación.
 - **Infraestructura de Servidores**: Servidores para alojar el sistema y asegurar su disponibilidad.
 
+# **Pruebas Automaticas**
+Cada historia completada cuenta con dos pruebas automaticas, una donde se verifica el "happy path" o flujo ideal y la otra donde comprueba casos excepcionales
+### Login/Logout:
+![image](https://github.com/user-attachments/assets/953e29bb-82bd-4eb8-a892-88f1c3208191)
+
+ 
+
+
 
