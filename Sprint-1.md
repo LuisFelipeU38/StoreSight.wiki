@@ -299,7 +299,11 @@ Se ha definido y asociado 1 caso de prueba funcional para esta historia de usuar
 
 - Caso de Prueba 1: El sistema debe mostrar el video procesado en menos de 3 minutos
 
-### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
+### **Ítem 2: Instrucciones para las pruebas funcionales:**
+
+- Caso de Prueba 1: Una vez se haya seleccionado un video correcto (mp4 o avi) en la pestaña de "Data" se debe iniciar un cronometro al mismo tiempo que se le da clic al botón "upload". El caso de prueba será exitoso si el sistema devuelve el video procesado en menos de 3 minutos.
+
+### **Ítem 3: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
 Se hizo la prueba respectiva para el caso.
 
 **Evidencia de Ejecución:**
@@ -311,7 +315,7 @@ Se hizo la prueba respectiva para el caso.
 **Reporte de errores:**
 **No se presentaron errores en los casos de prueba.**
 
-### **Ítem 3: Conexión Lógica entre Historia de Usuario y Caso de Prueba.
+### **Ítem 4: Conexión Lógica entre Historia de Usuario y Caso de Prueba.
 
 - Historia de Usuario (HU-20): Necesidad del usuario para tener un procesamiento rápido de sus videos.
 - Casos de Prueba: Diseñados para asegurar que el sistema procese todo video que se suba en un tiempo prudente.
@@ -323,7 +327,11 @@ Se ha definido y asociado 1 caso de prueba funcional para esta historia de usuar
 
 - Caso de Prueba 1: El sistema debe notificar en pantalla que el procesamiento ha sido completado
 
-### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
+### **Ítem 2: Instrucciones para las pruebas funcionales:**
+
+- Caso de Prueba 1: Pasos previos, haber subido un video en formato valido (mp4 o avi). Para que el caso de prueba sea exitoso, debe verse en alguna parte de la pantalla un mensaje que diga "el video ha sido subido y procesado exitosamente"
+
+### **Ítem 3: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
 Se hizo la prueba respectiva para el caso.
 
 **Evidencia de Ejecución:**
@@ -333,7 +341,7 @@ Se hizo la prueba respectiva para el caso.
 **Reporte de errores:**
 **No se presentaron errores en los casos de prueba.**
 
-### **Ítem 3: Conexión Lógica entre Historia de Usuario y Caso de Prueba**
+### **Ítem 4: Conexión Lógica entre Historia de Usuario y Caso de Prueba**
 
 - Historia de Usuario (HU-20): Necesidad del usuario de ser notificado cuando el sistema haya acabado, para que el usuario no pierda tiempo revisando múltiples veces el sistema.
 - Casos de Prueba: Diseñados para asegurar que el sistema notifique efectivamente al usuario.
@@ -346,7 +354,12 @@ Se han definido y asociado 2 casos de prueba funcionales para esta historia de u
 - Caso de Prueba 1: Validación de mensajes de error cuando el archivo subido no es compatible.
 - Caso de Prueba 2: Visualización de video procesado cuando el archivo subido es compatible
 
-### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
+### **Ítem 2: Instrucciones para las pruebas funcionales:**
+
+- Caso de Prueba 1: Para este caso se debe subir un archivo con formato no compatible (diferente a mp4 y avi, un ejemplo es jpg). El caso de prueba es exitoso si el sistema envía un mensaje de error notificando que el archivo tiene un formato invalido.
+- Caso de Prueba 2: Para este caso se debe subir un archivo con formato compatible (mp4 o avi). El caso de prueba ex exitoso si el sistema permite ver el video procesado que se genera luego de subir el archivo.
+
+### **Ítem 3: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
 Se hicieron las respectivas pruebas para cada caso.
 
 **Evidencia de Ejecución:**
@@ -361,7 +374,7 @@ Se hicieron las respectivas pruebas para cada caso.
 **Reporte de errores:**
 **No se presentaron errores en los casos de prueba.**
 
-### **Ítem 3: Escenarios Diferentes para Cada Caso de Prueba**
+### **Ítem 4: Escenarios Diferentes para Cada Caso de Prueba**
 Para cada caso de prueba se cuentan con distintos escenarios.
 
 **Caso de Prueba 1: subida correcta de video.**
@@ -374,7 +387,7 @@ Para cada caso de prueba se cuentan con distintos escenarios.
 - Escenario 2: Carga de un archivo no video, el sistema rechaza el archivo y muestra un error claro.
 
 
-### **Ítem 4: Conexión Lógica entre Historia de Usuario, Caso de Prueba y Reporte de Error**
+### **Ítem 5: Conexión Lógica entre Historia de Usuario, Caso de Prueba y Reporte de Error**
 
 - Historia de Usuario (HU-02): Necesidad del encargado de la tienda de validar si su video es compatible con el sistema.
 - Casos de Prueba: Diseñados para asegurar que el sistema procesa el video correctamente cuando se sube en un formato compatible, y muestra al usuario que se ha cometido un error de formato en caso contrario.
@@ -387,7 +400,13 @@ Se han definido y asociado 2 casos de prueba funcionales para esta historia de u
 
 - Caso de Prueba 1: Visualización de subida exitosa si el video es compatible.
 - Caso de Prueba 2: Validación de mensajes de error cuando el archivo subido no es compatible.
-### **Ítem 2: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
+
+### **Ítem 2: Instrucciones para las pruebas funcionales:**
+
+- Caso de Prueba 1: En la pestaña de "Data" subir un archivo mp4 o avi. La prueba es exitosa si el sistema permite subir el archivo y no imprime ningun error.
+- Caso de Prueba 2: En la pestaña de "Data" subir un archivo diferente a mp4 o avi. La prueba es exitosa si el sistema no permite subir el archivo y muestra un mensaje de error.
+
+### **Ítem 3: Evidencia de Ejecución de Casos de Prueba y Reporte de Errores**
 Se hicieron las respectivas pruebas para cada caso.
 
 **Evidencia de Ejecución:**
@@ -402,7 +421,7 @@ Se hicieron las respectivas pruebas para cada caso.
 **Reporte de errores:**
 **No se presentaron errores en los casos de prueba.**
 
-### **Ítem 3: Escenarios Diferentes para Cada Caso de Prueba**
+### **Ítem 4: Escenarios Diferentes para Cada Caso de Prueba**
 Para cada caso de prueba se cuentan con distintos escenarios.
 
 **Caso de Prueba 1: subida correcta de video.**
@@ -415,7 +434,7 @@ Para cada caso de prueba se cuentan con distintos escenarios.
 - Escenario 2: Carga de un archivo no video, el sistema rechaza el archivo y muestra un error claro.
 
 
-### **Ítem 4: Conexión Lógica entre Historia de Usuario, Caso de Prueba y Reporte de Error**
+### **Ítem 5: Conexión Lógica entre Historia de Usuario, Caso de Prueba y Reporte de Error**
 
 - Historia de Usuario (HU-01): Necesidad del encargado de la tienda de subir un video al sistema.
 - Casos de Prueba: Diseñados para asegurar que el sistema procesa el video correctamente cuando se sube en un formato compatible, y muestra al usuario que se ha cometido un error de formato en caso contrario.
