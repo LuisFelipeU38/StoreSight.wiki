@@ -151,16 +151,16 @@ Estimación de ingresos y gastos para el primer año de operaciones con un creci
 |----------------------------------------------|----------------------------------|-------|
 | **Propio (equipo emprendedor)**              |                                  |       |
 | **Otras fuentes**                            |                                  |       |
-| PERSONAL                                     | 5.000                             |       |
-| EQUIPOS                                      | 3.000                             |       |
-| SOFTWARE                                     | 2.000                             |       |
-| MATERIALES                                   | 1.500                             |       |
-| SALIDAS DE CAMPO                             | 1.000                             |       |
-| MATERIAL BIBLIOGRÁFICO                       | 500                               |       |
-| PUBLICACIONES, PATENTES O REGISTRO DE SOFTWARE | 2.000                             |       |
-| SERVICIOS TÉCNICOS                           | 1.500                             |       |
-| VIAJES                                       | 1.000                             |       |
-| **TOTAL**                                    |                                  | 17.500|
+| PERSONAL                                     | 21.700.000                       |       |
+| EQUIPOS                                      | 13.000.000                       |       |
+| SOFTWARE                                     | 8.700.000                        |       |
+| MATERIALES                                   | 6.500.000                        |       |
+| SALIDAS DE CAMPO                             | 4.350.000                        |       |
+| MATERIAL BIBLIOGRÁFICO                       | 2.200.000                        |       |
+| PUBLICACIONES, PATENTES O REGISTRO DE SOFTWARE | 8.700.000                      |       |
+| SERVICIOS TÉCNICOS                           | 6.500.000                        |       |
+| VIAJES                                       | 4.350.000                        |       |
+| **TOTAL**                                    |                                  | 76.000.000|
 
 #### Presupuesto de la Operación
 
@@ -168,18 +168,18 @@ Estimación de ingresos y gastos para el primer año de operaciones con un creci
 
 | Rubro                          | Valor mensual |
 |--------------------------------|---------------|
-| Sueldos del personal           | 2.500         |
-| Servicios públicos (internet, electricidad) | 300           |
-| Gastos de marketing            | 500           |
-| Suscripciones de software para análisis | 400       |
-| **Total Costos Fijos**        | **3.700**     |
+| Sueldos del personal           | 10.800.000    |
+| Servicios públicos (internet, electricidad) | 1.300.000      |
+| Gastos de marketing            | 2.200.000     |
+| Suscripciones de software para análisis | 1.700.000          |
+| **Total Costos Fijos**        | **16.000.000** |
 
 #### Costos Variables:
 
 | Rubro                          | Valor por unidad |
 |--------------------------------|------------------|
-| Análisis de video (por video) | 15               |
-| Soporte técnico (por cliente)  | 10               |
+| Análisis de video (por video) | 65.000            |
+| Soporte técnico (por cliente)  | 45.000           |
 
 #### Primer Año de Operación
 
