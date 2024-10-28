@@ -191,27 +191,31 @@ Estimación de ingresos y gastos para el primer año de operaciones con un creci
 - Informe detallado sobre los productos más vendidos y los lugares con mayor afluencia de clientes.
 
 #### Valor por Unidad o Cliente
-$100 por análisis.
+$55 por análisis.
 
 ### Proyección en el Primer Año de Operación:
 
-| Mes | Clientes o Ventas Estimados | Ingresos | Egresos | Ganancias |
-|-----|-----------------------------|----------|---------|-----------|
-| 1   | 10                          | $1.000   | $500    | $500      |
-| 2   | 15                          | $1.500   | $700    | $800      |
-| 3   | 20                          | $2.000   | $800    | $1.200    |
-| 4   | 25                          | $2.500   | $900    | $1.600    |
-| 5   | 30                          | $3.000   | $1.000  | $2.000    |
-| 6   | 35                          | $3.500   | $1.200  | $2.300    |
-| 7   | 40                          | $4.000   | $1.500  | $2.500    |
-| 8   | 45                          | $4.500   | $1.700  | $2.800    |
-| 9   | 50                          | $5.000   | $1.900  | $3.100    |
-| 10  | 55                          | $5.500   | $2.100  | $3.400    |
-| 11  | 60                          | $6.000   | $2.300  | $3.700    |
-| 12  | 70                          | $7.000   | $2.500  | $4.500    |
+| Mes | Ingresos   | Egresos    | Ganancias  |
+|-----|------------|------------|------------|
+| 0   | $0         | $76,000,000 | -$76,000,000 |
+| 1   | $2,400,000 | $5,000,000  | -$2,600,000 |
+| 2   | $3,600,000 | $5,500,000  | -$1,900,000 |
+| 3   | $4,800,000 | $6,000,000  | -$1,200,000 |
+| 4   | $6,000,000 | $7,000,000  | -$1,000,000 |
+| 5   | $7,200,000 | $7,700,000  | -$500,000  |
+| 6   | $8,400,000 | $9,000,000  | -$600,000  |
+| 7   | $9,600,000 | $10,000,000 | -$400,000  |
+| 8   | $10,800,000 | $12,000,000 | -$1,200,000 |
+| 9   | $12,000,000 | $13,000,000 | -$1,000,000 |
+| 10  | $13,200,000 | $13,000,000 | $200,000   |
+| 11  | $14,400,000 | $13,000,000 | $1,400,000 |
+| 12  | $16,800,000 | $14,000,000 | $2,800,000 |
+
+
 
 #### Balance y Punto de Equilibrio
-- Calcular y graficar el punto de equilibrio cuando los ingresos igualen a los egresos.
+
+![{F2E7D2B4-94A6-4C8E-B6F1-97CC24761EB6}](https://github.com/user-attachments/assets/6f5ac146-6b05-433e-b59e-f45f892b7cc8)
 
 ### **Necesidades de Financiamiento:**
 - **Recursos a Financiar:**
