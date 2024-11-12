@@ -444,3 +444,12 @@ Asesoria Con el Profesor Wilmer:
 ![image](https://github.com/user-attachments/assets/292d6431-320b-4e27-8fdc-458eeab06235)
 ![image](https://github.com/user-attachments/assets/635aa94a-479d-40f8-a073-fe90590dd088)
 
+
+# **Protocolo de investigación de usuarios - StoreSight**
+
+## 1. Objetivo principal
+## 1. Metodología
+## 1. Logística de la prueba
+## 1. Muestra
+## 1. Flujo de actividades de una sesión
+## 1. Hipótesis, tareas y preguntas
