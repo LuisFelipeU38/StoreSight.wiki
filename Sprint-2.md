@@ -454,6 +454,12 @@ Desarrollar una solución de análisis de tráfico de clientes en tiendas median
 Se seleccionarán cinco usuarios externos al desarrollo para realizar pruebas de usabilidad y funcionalidad en la plataforma. Los usuarios llevarán a cabo tareas clave, como registro, carga de videos y revisión de reportes, en sesiones presenciales y virtuales. Se recogerá su feedback a través de observación directa y cuestionarios. Los resultados de la prueba serán analizados para identificar mejoras necesarias en la interfaz y en el funcionamiento general de la aplicación.
 
 ## 3. Logística de la prueba
++ Historias de usuario evaluadas:
++ Sub-lists are made by indenting 2 spaces:
+  - Implementacion Login/Logout [#20](https://github.com/LuisFelipeU38/StoreSight/issues/20)
+    
+
+
 ## 4. Muestra
 ## 5. Flujo de actividades de una sesión
 ## 6. Hipótesis, tareas y preguntas
