@@ -473,6 +473,15 @@ Se seleccionarán cinco usuarios externos al desarrollo para realizar pruebas de
   - Subir Video: Cargar un video de prueba en la plataforma.
   - Generación de Reportes: Acceder al reporte generado tras el procesamiento del video, observando información y gráficos. 
 
++ Recolección de Datos:
+  - En sesiones presenciales, se recogerán observaciones de interacción en tiempo real.
+  - En sesiones virtuales, los usuarios completarán un cuestionario al final para documentar su experiencia y dificultades.
+
++ Evaluación y Retroalimentación:
+  - Los comentarios y observaciones serán analizados para identificar áreas de mejora en la interfaz y en las funcionalidades críticas, como la 
+    visualización y la interacción con los reportes generados.
+
+
 ## 4. Muestra
 ## 5. Flujo de actividades de una sesión
 ## 6. Hipótesis, tareas y preguntas
