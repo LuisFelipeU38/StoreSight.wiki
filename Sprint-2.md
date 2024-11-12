@@ -448,8 +448,12 @@ Asesoria Con el Profesor Wilmer:
 # **Protocolo de investigación de usuarios - StoreSight**
 
 ## 1. Objetivo principal
-## 1. Metodología
-## 1. Logística de la prueba
-## 1. Muestra
-## 1. Flujo de actividades de una sesión
-## 1. Hipótesis, tareas y preguntas
+Desarrollar una solución de análisis de tráfico de clientes en tiendas mediante la detección de zonas de mayor concentración de personas. A través del uso de visión por computadora y modelos de detección de objetos (como YOLO-Ultralytics) aplicados a videos de cámaras de seguridad, se busca identificar las áreas más frecuentadas en el espacio comercial. Esto permitirá a los gerentes optimizar la disposición de productos en función de los patrones de movimiento de los clientes, mejorando la experiencia de compra y potencialmente aumentando las ventas.
+
+## 2. Metodología
+Se seleccionarán cinco usuarios externos al desarrollo para realizar pruebas de usabilidad y funcionalidad en la plataforma. Los usuarios llevarán a cabo tareas clave, como registro, carga de videos y revisión de reportes, en sesiones presenciales y virtuales. Se recogerá su feedback a través de observación directa y cuestionarios. Los resultados de la prueba serán analizados para identificar mejoras necesarias en la interfaz y en el funcionamiento general de la aplicación.
+
+## 3. Logística de la prueba
+## 4. Muestra
+## 5. Flujo de actividades de una sesión
+## 6. Hipótesis, tareas y preguntas
