@@ -455,10 +455,23 @@ Se seleccionarán cinco usuarios externos al desarrollo para realizar pruebas de
 
 ## 3. Logística de la prueba
 + Historias de usuario evaluadas:
-+ Sub-lists are made by indenting 2 spaces:
-  - Implementacion Login/Logout [#20](https://github.com/LuisFelipeU38/StoreSight/issues/20)
+  - Implementación Login/Logout [#20](https://github.com/LuisFelipeU38/StoreSight/issues/20)
+  - Notificaciones de Procesamiento [#13](https://github.com/LuisFelipeU38/StoreSight/issues/13)
+  - Detección de clientes [#16](https://github.com/LuisFelipeU38/StoreSight/issues/16)
+  - Subir video [#1](https://github.com/LuisFelipeU38/StoreSight/issues/1)
+  - Generación de Reportes [#4](https://github.com/LuisFelipeU38/StoreSight/issues/4)
     
++ Configuración del Entorno de Prueba:
+  - En entornos presenciales, se proveerá acceso a una computadora con la aplicación web de StoreSight y se supervisará la prueba.
+  - En entornos virtuales, se compartirá el repositorio de acceso a la plataforma, junto con una breve guía de uso.
 
++ Cada usuario será instruido para completar las siguientes tareas, correspondientes a las historias de usuario seleccionadas:
+  - Login/Logout: Ingresar al sistema con credenciales proporcionadas y cerrar sesión correctamente.
+  - Notificaciones de Procesamiento: Subir un video y verificar la notificación de procesamiento exitoso.
+  - Detección de Clientes: Revisar las áreas más frecuentadas según el análisis del sistema, comprobando la funcionalidad de visitas en el 
+    reporte.
+  - Subir Video: Cargar un video de prueba en la plataforma.
+  - Generación de Reportes: Acceder al reporte generado tras el procesamiento del video, observando información y gráficos. 
 
 ## 4. Muestra
 ## 5. Flujo de actividades de una sesión
