@@ -481,7 +481,45 @@ Se seleccionarán cinco usuarios externos al desarrollo para realizar pruebas de
   - Los comentarios y observaciones serán analizados para identificar áreas de mejora en la interfaz y en las funcionalidades críticas, como la 
     visualización y la interacción con los reportes generados.
 
+## 4. Flujo de actividades de una sesión
+  - El usuario navega por la interfaz principal.
+  - El usuario completa el formulario de registro y accede con sus datos.
+  - El usuario ingresa al apartado de 'Comenzar'.
+  - El usuario carga el video y espera por su procesamiento.
+  - El usuario visualiza el video procesado.
+  - El usuario accede a la interfaz de información.
+  - El usuario cierra sesión.
 
-## 4. Muestra
-## 5. Flujo de actividades de una sesión
-## 6. Hipótesis, tareas y preguntas
+## 5. Criterios de éxito
++ Registro y Autenticación:
+  - Los usuarios deben poder registrarse e iniciar sesión sin problemas, y cada acción debe confirmar que el sistema gestiona correctamente los datos de 
+    acceso.
++ Subida de Video:
+  - Los usuarios deben poder subir videos de forma sencilla y sin errores. La plataforma debe manejar adecuadamente archivos en el formato y tamaño 
+    permitidos.
++ Notificaciones de Procesamiento:
+  - Los usuarios deben recibir notificaciones claras y puntuales sobre el estado de procesamiento de los videos cargados, incluyendo la finalización del 
+    análisis.
++ Detección y Análisis de Clientes:
+  - El sistema debe generar correctamente el análisis del video, con cajas y gráficos de interacción que reflejen las áreas más frecuentadas de la 
+    tienda.
++ Generación y Visualización de Reportes:
+  - Los usuarios deben acceder fácilmente a los reportes generados, con una visualización clara y comprensible que permita la toma de decisiones 
+    informadas.
++ Satisfacción del Usuario:
+  - Los usuarios deben sentirse cómodos y satisfechos con la plataforma, percibiendo que facilita el análisis de comportamiento en su tienda.
+
+## 6. Resultados esperados:
+
++ Identificación de zonas más frecuentadas en la tienda: 
+  - A través de los videos generados, se espera visualizar claramente las áreas de tránsito de clientes, permitiendo identificar puntos de 
+    interés y zonas de baja interacción.
+
++ Optimización en la disposición de productos: 
+  - Con base en los datos recopilados, los gerentes podrán reorganizar los productos en la tienda para 
+    atraer más clientes a áreas menos frecuentadas o resaltar productos estratégicamente.
+
++ Reportes visuales fáciles de interpretar: 
+  - Los reportes generados en la plataforma, incluyendo datos y gráficos, serán visuales e intuitivos, facilitando el análisis rápido de la interacción 
+    de los clientes sin necesidad de conocimientos técnicos avanzados.
+
